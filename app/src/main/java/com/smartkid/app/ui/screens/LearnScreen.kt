@@ -17,8 +17,8 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.KeyboardArrowLeft
-import androidx.compose.material.icons.filled.KeyboardArrowRight
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowLeft
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -31,6 +31,7 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -54,7 +55,7 @@ import java.time.format.DateTimeFormatter
 
 @Composable
 fun LearnScreen() {
-    var tab by remember { mutableIntStateOf(0) }
+    var tab by rememberSaveable { mutableIntStateOf(0) }
     Column(Modifier.fillMaxSize()) {
         Text(
             "Belajar & Kebiasaan",
@@ -155,7 +156,7 @@ private fun HabitTracker() {
                     Spacer(Modifier.height(8.dp))
                     Text(selected.name, style = MaterialTheme.typography.titleSmall)
                     Row(verticalAlignment = Alignment.CenterVertically) {
-                        IconButton(onClick = { month = month.minusMonths(1) }) { Icon(Icons.Filled.KeyboardArrowLeft, "Bulan sebelumnya") }
+                        IconButton(onClick = { month = month.minusMonths(1) }) { Icon(Icons.AutoMirrored.Filled.KeyboardArrowLeft, "Bulan sebelumnya") }
                         Text(
                             month.format(DateTimeFormatter.ofPattern("MMMM yyyy", ID_LOCALE)),
                             modifier = Modifier.weight(1f), textAlign = TextAlign.Center,
@@ -163,7 +164,7 @@ private fun HabitTracker() {
                         )
                         IconButton(
                             onClick = { if (month.isBefore(YearMonth.from(today))) month = month.plusMonths(1) },
-                        ) { Icon(Icons.Filled.KeyboardArrowRight, "Bulan berikutnya") }
+                        ) { Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, "Bulan berikutnya") }
                     }
                     val days = s.logs[selected.id] ?: emptySet()
                     val cells = (1..month.lengthOfMonth()).map { d ->

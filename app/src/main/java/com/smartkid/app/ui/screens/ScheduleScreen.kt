@@ -15,8 +15,8 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.KeyboardArrowLeft
-import androidx.compose.material.icons.filled.KeyboardArrowRight
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowLeft
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -122,7 +122,7 @@ fun ScheduleScreen(nav: NavHostController) {
 fun WeekStrip(selected: LocalDate, today: LocalDate, onSelect: (LocalDate) -> Unit) {
     val monday = selected.with(DayOfWeek.MONDAY)
     Row(verticalAlignment = Alignment.CenterVertically) {
-        IconButton(onClick = { onSelect(selected.minusWeeks(1)) }) { Icon(Icons.Filled.KeyboardArrowLeft, "Minggu sebelumnya") }
+        IconButton(onClick = { onSelect(selected.minusWeeks(1)) }) { Icon(Icons.AutoMirrored.Filled.KeyboardArrowLeft, "Minggu sebelumnya") }
         Row(Modifier.weight(1f), horizontalArrangement = Arrangement.spacedBy(4.dp)) {
             for (i in 0..6) {
                 val d = monday.plusDays(i.toLong())
@@ -149,6 +149,6 @@ fun WeekStrip(selected: LocalDate, today: LocalDate, onSelect: (LocalDate) -> Un
                 }
             }
         }
-        IconButton(onClick = { onSelect(selected.plusWeeks(1)) }) { Icon(Icons.Filled.KeyboardArrowRight, "Minggu berikutnya") }
+        IconButton(onClick = { onSelect(selected.plusWeeks(1)) }) { Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, "Minggu berikutnya") }
     }
 }

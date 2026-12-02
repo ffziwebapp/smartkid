@@ -17,7 +17,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.ArrowBack
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
@@ -143,7 +143,7 @@ fun ScheduleEditorScreen(id: Long, onDone: () -> Unit) {
         topBar = {
             TopAppBar(
                 title = { Text(if (id == 0L) "Jadwal baru" else "Ubah jadwal") },
-                navigationIcon = { IconButton(onClick = onDone) { Icon(Icons.Filled.ArrowBack, "Kembali") } },
+                navigationIcon = { IconButton(onClick = onDone) { Icon(Icons.AutoMirrored.Filled.ArrowBack, "Kembali") } },
                 actions = {
                     if (id != 0L) IconButton(onClick = { confirmDelete = true }) { Icon(Icons.Filled.Delete, "Hapus") }
                 },

@@ -10,7 +10,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.ArrowBack
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material3.Button
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -69,7 +69,7 @@ fun ParentGateScreen(onBack: () -> Unit, onUnlocked: () -> Unit) {
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.Top,
     ) {
-        IconButton(onClick = onBack, modifier = Modifier.align(Alignment.Start)) { Icon(Icons.Filled.ArrowBack, "Kembali") }
+        IconButton(onClick = onBack, modifier = Modifier.align(Alignment.Start)) { Icon(Icons.AutoMirrored.Filled.ArrowBack, "Kembali") }
         Text("👨‍👩‍👧", fontSize = 48.sp)
         Text("Parent Mode", style = MaterialTheme.typography.headlineSmall)
         Spacer(Modifier.height(6.dp))
