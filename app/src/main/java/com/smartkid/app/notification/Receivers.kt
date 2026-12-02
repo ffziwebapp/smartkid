@@ -50,6 +50,7 @@ class AlarmReceiver : BroadcastReceiver() {
         val epochDay = intent.getLongExtra(AlarmScheduler.EXTRA_EPOCH_DAY, -1)
         val index = intent.getIntExtra(AlarmScheduler.EXTRA_INDEX, 0)
         if (scheduleId < 0) return
+        Log.i(TAG, "Alarm diterima: type=$type id=$scheduleId day=$epochDay index=$index")
 
         runAsync {
             val c = context.container
@@ -63,6 +64,7 @@ class AlarmReceiver : BroadcastReceiver() {
             val log = repo.getLog(scheduleId, epochDay)
             val closed = log?.status == TaskStatus.DONE || log?.status == TaskStatus.SKIPPED
             val ended = !now.isBefore(ScheduleRules.endDateTime(item, epochDay, now.zone))
+            Log.i(TAG, "Proses alarm '${item.title}': closed=$closed ended=$ended")
 
             when (type) {
                 AlarmScheduler.TYPE_MAIN -> {

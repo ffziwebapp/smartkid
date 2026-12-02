@@ -6,6 +6,7 @@ import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.SemanticsNodeInteraction
 import androidx.compose.ui.test.performSemanticsAction
+import androidx.compose.ui.test.hasClickAction
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithContentDescription
@@ -47,6 +48,9 @@ class UiSmokeTest {
     private fun SemanticsNodeInteraction.tap(): SemanticsNodeInteraction =
         performSemanticsAction(SemanticsActions.OnClick)
 
+    /** Tab navigasi bawah: dicari dari teks label yang bisa diklik. */
+    private fun navTab(label: String) = compose.onNode(hasText(label) and hasClickAction()).tap()
+
     private fun typePin(pin: String) = pin.forEach { compose.onNodeWithText(it.toString()).tap() }
 
     @Test
@@ -68,21 +72,21 @@ class UiSmokeTest {
         waitText("Target belajar hari ini")
 
         // --- Tab Jadwal ---
-        compose.onNodeWithContentDescription("Jadwal").tap()
+        navTab("Jadwal")
         waitText("Kelola")
 
         // --- Tab Belajar (Habit Tracker) ---
-        compose.onNodeWithContentDescription("Belajar").tap()
+        navTab("Belajar")
         waitText("Ceklis hari ini")
         compose.onNodeWithText("Modul Belajar").tap()
         waitText("Tahap 2 sedang disiapkan")
 
         // --- Tab AI Coach ---
-        compose.onNodeWithContentDescription("AI Coach").tap()
+        navTab("AI Coach")
         waitText("AI Learning Coach")
 
         // --- Tab Profil -> Pengaturan pengingat ---
-        compose.onNodeWithContentDescription("Profil").tap()
+        navTab("Profil")
         waitText("Pengaturan pengingat")
         compose.onNodeWithText("Pengaturan pengingat").tap()
         waitText("Uji notifikasi")

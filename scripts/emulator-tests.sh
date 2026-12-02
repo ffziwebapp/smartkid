@@ -34,6 +34,12 @@ cp -r app/build/outputs/androidTest-results "$OUT/androidTest-results-api$API" 2
 log "--- Uji sistem (aplikasi ditutup / hemat baterai / restart) ---"
 adb install -r "$APK" >> "$REPORT" 2>&1
 adb shell pm grant $PKG android.permission.POST_NOTIFICATIONS 2>/dev/null || true
+# Seperti pemakaian nyata: aplikasi dibuka sekali setelah dipasang, lalu ditinggal ke layar utama.
+adb shell am start -W -n "$PKG/com.smartkid.app.MainActivity" >> "$REPORT" 2>&1
+sleep 5
+adb shell input keyevent 3
+sleep 2
+log "   standby bucket: $(adb shell am get-standby-bucket $PKG 2>/dev/null | tr -d '\r')"
 
 seed() { # judul, menit
   adb shell am broadcast --include-stopped-packages -n "$PKG/com.smartkid.app.DebugHookReceiver" \
