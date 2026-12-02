@@ -21,6 +21,15 @@ import java.time.LocalDateTime
  */
 class DebugHookReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
+        if (intent.action == "com.smartkid.app.debug.CHECK") {
+            // Diagnosis: daftar judul notifikasi SMARTKID yang sedang tampil.
+            val nm = context.getSystemService(android.app.NotificationManager::class.java)
+            val titles = nm.activeNotifications.joinToString("|") {
+                it.notification.extras.getCharSequence(android.app.Notification.EXTRA_TITLE)?.toString() ?: "?"
+            }
+            setResultData("ACTIVE[$titles]")
+            return
+        }
         val minutes = intent.getIntExtra("minutes", 2)
         val title = intent.getStringExtra("title") ?: "UJI_OTOMATIS"
         val pending = goAsync()

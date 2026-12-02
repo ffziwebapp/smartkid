@@ -2,12 +2,14 @@ package com.smartkid.app
 
 import android.Manifest
 import android.os.Build
+import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.test.ExperimentalTestApi
+import androidx.compose.ui.test.SemanticsNodeInteraction
+import androidx.compose.ui.test.performSemanticsAction
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
-import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performTextInput
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -41,7 +43,11 @@ class UiSmokeTest {
     private fun exists(text: String): Boolean =
         compose.onAllNodes(hasText(text, substring = true)).fetchSemanticsNodes().isNotEmpty()
 
-    private fun typePin(pin: String) = pin.forEach { compose.onNodeWithText(it.toString()).performClick() }
+    /** Klik lewat aksi aksesibilitas (tidak bergantung injeksi sentuhan yang sering ditolak di emulator CI). */
+    private fun SemanticsNodeInteraction.tap(): SemanticsNodeInteraction =
+        performSemanticsAction(SemanticsActions.OnClick)
+
+    private fun typePin(pin: String) = pin.forEach { compose.onNodeWithText(it.toString()).tap() }
 
     @Test
     fun fullAppWalkthrough() {
@@ -50,11 +56,11 @@ class UiSmokeTest {
         // --- Onboarding (jika belum pernah) ---
         if (exists("Selamat datang di SMARTKID")) {
             compose.onNodeWithText("Nama panggilanmu").performTextInput("Raka")
-            compose.onNodeWithText("Lanjut").performClick()
+            compose.onNodeWithText("Lanjut").tap()
             waitText("PIN Orang Tua")
-            compose.onNodeWithText("Lewati, buat nanti").performScrollTo().performClick()
+            compose.onNodeWithText("Lewati, buat nanti").performScrollTo().tap()
             waitText("Aktifkan pengingat")
-            compose.onNodeWithText("Mulai pakai SMARTKID").performScrollTo().performClick()
+            compose.onNodeWithText("Mulai pakai SMARTKID").performScrollTo().tap()
         }
 
         // --- Home ---
@@ -62,58 +68,58 @@ class UiSmokeTest {
         waitText("Target belajar hari ini")
 
         // --- Tab Jadwal ---
-        compose.onNodeWithContentDescription("Jadwal").performClick()
+        compose.onNodeWithContentDescription("Jadwal").tap()
         waitText("Kelola")
 
         // --- Tab Belajar (Habit Tracker) ---
-        compose.onNodeWithContentDescription("Belajar").performClick()
+        compose.onNodeWithContentDescription("Belajar").tap()
         waitText("Ceklis hari ini")
-        compose.onNodeWithText("Modul Belajar").performClick()
+        compose.onNodeWithText("Modul Belajar").tap()
         waitText("Tahap 2 sedang disiapkan")
 
         // --- Tab AI Coach ---
-        compose.onNodeWithContentDescription("AI Coach").performClick()
+        compose.onNodeWithContentDescription("AI Coach").tap()
         waitText("AI Learning Coach")
 
         // --- Tab Profil -> Pengaturan pengingat ---
-        compose.onNodeWithContentDescription("Profil").performClick()
+        compose.onNodeWithContentDescription("Profil").tap()
         waitText("Pengaturan pengingat")
-        compose.onNodeWithText("Pengaturan pengingat").performClick()
+        compose.onNodeWithText("Pengaturan pengingat").tap()
         waitText("Uji notifikasi")
-        compose.onNodeWithContentDescription("Kembali").performClick()
+        compose.onNodeWithContentDescription("Kembali").tap()
 
         // --- Parent Mode ---
         waitText("Parent Mode")
-        compose.onNodeWithText("Parent Mode").performClick()
+        compose.onNodeWithText("Parent Mode").tap()
         waitText("PIN orang tua")
         if (exists("Buat PIN orang tua")) {
             typePin("1234")
-            compose.onNodeWithText("Lanjut").performClick()
+            compose.onNodeWithText("Lanjut").tap()
             waitText("Ketik ulang PIN")
             typePin("1234")
-            compose.onNodeWithText("Simpan PIN").performClick()
+            compose.onNodeWithText("Simpan PIN").tap()
         } else {
             typePin("1234")
-            compose.onNodeWithText("Buka").performClick()
+            compose.onNodeWithText("Buka").tap()
         }
         waitText("Parent Dashboard")
         waitText("Persentase tugas selesai")
 
-        compose.onNodeWithText("Jadwal").performClick()
+        compose.onNodeWithText("Jadwal").tap()
         waitText("jadwal aktif")
-        compose.onNodeWithText("Tambah jadwal").performClick()
+        compose.onNodeWithText("Tambah jadwal").tap()
         waitText("Jadwal baru")
         compose.onNodeWithText("Nama aktivitas").performTextInput("Tes UI Otomatis")
-        compose.onNodeWithText("Simpan jadwal").performScrollTo().performClick()
+        compose.onNodeWithText("Simpan jadwal").performScrollTo().tap()
         waitText("jadwal aktif")
 
         val container = (compose.activity.application as SmartKidApp).container
         val saved = runBlocking { container.scheduleRepository.getActive().any { it.title == "Tes UI Otomatis" } }
         assertTrue("Jadwal baru harus tersimpan di database", saved)
 
-        compose.onNodeWithText("Laporan").performClick()
+        compose.onNodeWithText("Laporan").tap()
         waitText("Bagikan laporan")
-        compose.onNodeWithText("Lainnya").performClick()
+        compose.onNodeWithText("Lainnya").tap()
         waitText("Target belajar harian")
 
         // Bersihkan jadwal uji

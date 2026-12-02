@@ -7,6 +7,7 @@
             android:exported="true">
             <intent-filter>
                 <action android:name="com.smartkid.app.debug.SEED" />
+                <action android:name="com.smartkid.app.debug.CHECK" />
             </intent-filter>
         </receiver>
     </application>

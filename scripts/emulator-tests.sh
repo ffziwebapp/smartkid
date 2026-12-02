@@ -41,6 +41,14 @@ seed() { # judul, menit
   sleep 4
 }
 has_notif() { adb shell dumpsys notification --noredact 2>/dev/null | grep -q "$1"; }
+app_check() { adb shell am broadcast -n "$PKG/com.smartkid.app.DebugHookReceiver" -a com.smartkid.app.debug.CHECK 2>/dev/null | grep -o 'ACTIVE\[[^]]*\]'; }
+diag() { # judul
+  log "   [diagnosis] alarm SMARTKID terpasang: $(adb shell dumpsys alarm | grep -c "$PKG")"
+  log "   [diagnosis] dumpsys notification baris paket: $(adb shell dumpsys notification --noredact | grep -c "$PKG")"
+  adb shell dumpsys notification --noredact | grep -A3 "android.title" | grep -i "uji" | head -5 >> "$REPORT" 2>&1
+  log "   [diagnosis] notifikasi aktif menurut aplikasi: $(app_check)"
+  adb logcat -d -s SmartKidReceiver:I SmartKidAlarm:I SMARTKID_TEST:I AndroidRuntime:E | tail -25 >> "$REPORT" 2>&1
+}
 wait_notif() { # judul, batas detik
   local t=0
   while [ $t -lt "$2" ]; do
@@ -59,7 +67,7 @@ kill_app() {
 log "A. Notifikasi saat aplikasi ditutup"
 seed UJI_TUTUP 2
 kill_app
-if wait_notif UJI_TUTUP 200; then result "Notifikasi muncul saat aplikasi ditutup" PASS; else result "Notifikasi muncul saat aplikasi ditutup" FAIL; fi
+if wait_notif UJI_TUTUP 200; then result "Notifikasi muncul saat aplikasi ditutup" PASS; else diag; result "Notifikasi muncul saat aplikasi ditutup" FAIL; fi
 
 # B. Hemat baterai + Doze (deep idle)
 log "B. Notifikasi saat mode hemat baterai + Doze"
@@ -73,7 +81,7 @@ adb shell dumpsys deviceidle enable >> "$REPORT" 2>&1
 adb shell input keyevent 223 || true   # layar mati
 adb shell dumpsys deviceidle force-idle >> "$REPORT" 2>&1
 log "   deviceidle: $(adb shell dumpsys deviceidle get deep | tr -d '\r')"
-if wait_notif UJI_HEMAT 200; then result "Notifikasi muncul saat hemat baterai + Doze" PASS; else result "Notifikasi muncul saat hemat baterai + Doze" FAIL; fi
+if wait_notif UJI_HEMAT 200; then result "Notifikasi muncul saat hemat baterai + Doze" PASS; else diag; result "Notifikasi muncul saat hemat baterai + Doze" FAIL; fi
 adb shell dumpsys deviceidle unforce >> "$REPORT" 2>&1
 adb shell cmd power set-mode 0 > /dev/null 2>&1 || true
 adb shell settings put global low_power 0
@@ -92,7 +100,7 @@ for i in $(seq 1 120); do
 done
 log "   boot selesai dalam $(( $(date +%s) - BOOT_START ))s"
 adb shell input keyevent 82 || true    # buka kunci layar bila ada
-if wait_notif UJI_REBOOT 480; then result "Notifikasi muncul setelah restart" PASS; else result "Notifikasi muncul setelah restart" FAIL; fi
+if wait_notif UJI_REBOOT 480; then result "Notifikasi muncul setelah restart" PASS; else diag; result "Notifikasi muncul setelah restart" FAIL; fi
 adb logcat -d -s SmartKidReceiver:I SmartKidAlarm:I SMARTKID_TEST:I | tail -20 >> "$REPORT" 2>&1
 
 # ---------------------------------------------------------------- Ringkasan
