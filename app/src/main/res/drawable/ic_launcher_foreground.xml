@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- buku kiri -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,44 C38,40 46,40 53,44 L53,74 C46,70 38,70 30,74 Z" />
+    <!-- buku kanan -->
+    <path
+        android:fillColor="#E0E7FF"
+        android:pathData="M55,44 C62,40 70,40 78,44 L78,74 C70,70 62,70 55,74 Z" />
+    <!-- bintang -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M54,22 L57.2,29.6 L65.4,30.3 L59.2,35.7 L61.1,43.7 L54,39.4 L46.9,43.7 L48.8,35.7 L42.6,30.3 L50.8,29.6 Z" />
+</vector>
