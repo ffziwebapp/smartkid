@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="com.smartkid.app.NotificationFlowTest" tests="4" failures="0" errors="0" skipped="0" time="134.747" timestamp="2026-12-02T07:03:11" hostname="localhost">
+  <properties>
+    <property name="device" value="emulator-5554 - 14" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="permissionsAndExactAlarmAvailable" classname="com.smartkid.app.NotificationFlowTest" time="0.016" />
+  <testcase name="testNotificationAppears" classname="com.smartkid.app.NotificationFlowTest" time="5.026" />
+  <testcase name="scheduledNotificationWithDoneSnoozeSkipActions" classname="com.smartkid.app.NotificationFlowTest" time="119.156" />
+  <testcase name="fullAppWalkthrough" classname="com.smartkid.app.UiSmokeTest" time="8.714" />
+</testsuite>

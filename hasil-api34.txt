@@ -1,0 +1,66 @@
+[07:00:25] === SMARTKID uji emulator API 34 ===
+Android 14
+[07:00:25] --- Instrumented test (UI + notifikasi + tombol aksi) ---
+[07:03:13] ✅ PASS  Instrumented test (UiSmokeTest, NotificationFlowTest)
+[07:03:13] --- Uji sistem (aplikasi ditutup / hemat baterai / restart) ---
+Performing Streamed Install
+Success
+Starting: Intent { cmp=com.smartkid.app.debug/com.smartkid.app.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.smartkid.app.debug/com.smartkid.app.MainActivity
+TotalTime: 1048
+WaitTime: 1066
+Complete
+[07:03:21]    standby bucket: 10
+Added: com.smartkid.app.debug
+[07:03:21]    optimasi baterai: SMARTKID dikecualikan (whitelist)
+[07:03:21] A. Notifikasi saat aplikasi ditutup
+Broadcasting: Intent { act=com.smartkid.app.debug.SEED flg=0x400020 cmp=com.smartkid.app.debug/com.smartkid.app.DebugHookReceiver (has extras) }
+Broadcast completed: result=0
+[07:03:27]    proses aplikasi sudah tidak berjalan
+[07:03:27]    [kondisi] bucket=5 low_power=0 deep=ACTIVE
+[07:05:03]    notifikasi 'UJI_TUTUP' muncul setelah 95s menunggu
+[07:05:03] ✅ PASS  Notifikasi muncul saat aplikasi ditutup
+[07:05:03] B. Notifikasi setelah HP restart (aplikasi tidak dibuka)
+Broadcasting: Intent { act=com.smartkid.app.debug.SEED flg=0x400020 cmp=com.smartkid.app.debug/com.smartkid.app.DebugHookReceiver (has extras) }
+Broadcast completed: result=0
+[07:05:31]    boot selesai dalam 24s
+[07:05:53]    [kondisi] bucket=5 low_power=0 deep=ACTIVE
+[07:11:00]    notifikasi 'UJI_REBOOT' muncul setelah 305s menunggu
+[07:11:00] ✅ PASS  Notifikasi muncul setelah restart
+[07:11:00] C. Notifikasi saat mode hemat baterai + Doze (SMARTKID tidak dibatasi baterai)
+Broadcasting: Intent { act=com.smartkid.app.debug.SEED flg=0x400020 cmp=com.smartkid.app.debug/com.smartkid.app.DebugHookReceiver (has extras) }
+Broadcast completed: result=0
+[07:11:06]    proses aplikasi sudah tidak berjalan
+Now forced in to deep idle mode
+[07:11:07]    [kondisi] bucket=5 low_power=1 deep=IDLE
+[07:13:02]    notifikasi 'UJI_HEMAT' muncul setelah 115s menunggu
+[07:13:02] ✅ PASS  Notifikasi muncul saat hemat baterai + Doze
+Light state: OVERRIDE, deep state: IDLE
+[07:13:02] D. [INFO] Hemat baterai + Doze TANPA pengecualian optimasi baterai
+Removed: com.smartkid.app.debug
+Broadcasting: Intent { act=com.smartkid.app.debug.SEED flg=0x400020 cmp=com.smartkid.app.debug/com.smartkid.app.DebugHookReceiver (has extras) }
+Broadcast completed: result=0
+[07:13:09]    proses aplikasi sudah tidak berjalan
+Now forced in to deep idle mode
+[07:15:04]    notifikasi 'UJI_TANPAWL' muncul setelah 115s menunggu
+[07:15:04] ℹ️  INFO  tanpa pengecualian baterai: notifikasi TETAP muncul
+Light state: OVERRIDE, deep state: IDLE
+Added: com.smartkid.app.debug
+--------- beginning of main
+12-02 07:05:42.494  3499  3499 I SmartKidReceiver: SystemEvent: android.intent.action.BOOT_COMPLETED
+12-02 07:05:43.106  3499  3632 I SmartKidAlarm: rescheduleAll: 31 jadwal
+12-02 07:05:43.148  3499  3640 I SmartKidAlarm: rescheduleAll: 31 jadwal
+12-02 07:11:00.011  3499  3499 I SmartKidReceiver: Alarm diterima: type=main id=31 day=20789 index=0
+12-02 07:11:00.014  3499  3647 I SmartKidReceiver: Proses alarm 'UJI_REBOOT': closed=false ended=false
+12-02 07:11:00.371  3499  3647 I SMARTKID_TEST: SEED id=32 title=UJI_HEMAT start=2026-12-02T07:13
+12-02 07:13:00.180  4872  4872 I SmartKidReceiver: Alarm diterima: type=main id=32 day=20789 index=0
+12-02 07:13:00.191  4872  4892 I SmartKidReceiver: Proses alarm 'UJI_HEMAT': closed=false ended=false
+12-02 07:13:00.229  4872  4890 I SmartKidAlarm: rescheduleAll: 32 jadwal
+12-02 07:13:02.943  4872  4892 I SMARTKID_TEST: SEED id=33 title=UJI_TANPAWL start=2026-12-02T07:15
+12-02 07:15:00.231  5125  5125 I SmartKidReceiver: Alarm diterima: type=main id=33 day=20789 index=0
+12-02 07:15:00.238  5125  5147 I SmartKidReceiver: Proses alarm 'UJI_TANPAWL': closed=false ended=false
+12-02 07:15:00.276  5125  5148 I SmartKidAlarm: rescheduleAll: 33 jadwal
+[07:15:05] --- Crash log ---
+[07:15:05] === Selesai: 0 kegagalan ===

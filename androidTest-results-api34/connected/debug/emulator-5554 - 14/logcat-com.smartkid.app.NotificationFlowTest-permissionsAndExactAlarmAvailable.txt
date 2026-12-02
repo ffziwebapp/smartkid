@@ -1,0 +1,20 @@
+12-02 07:00:56.706  4552  4583 I TestRunner: started: permissionsAndExactAlarmAvailable(com.smartkid.app.NotificationFlowTest)
+12-02 07:00:56.707  1435  4090 I Checkin : [CheckinRequestProcessor] Default Task : Checkin Succeeded: https://android.googleapis.com/checkin (fragment #1).
+12-02 07:00:56.708  1435  3200 I ModuleSetMgr: Download of container feature tflite_gpu_dynamite is disabled.
+12-02 07:00:56.709  1435  3200 I ModuleSetMgr: Download of container feature userstatus_impl is disabled.
+12-02 07:00:56.709  1435  3200 I ModuleSetMgr: Download of container feature usonia_iam is disabled.
+12-02 07:00:56.715  4552  4583 I UiAutomation: Initialized for user 0 on display 0
+12-02 07:00:56.717  1435  3200 I ModuleSetMgr: Download of container feature vision.face is disabled.
+12-02 07:00:56.717  1435  3200 I ModuleSetMgr: Download of container feature vision.ica is disabled.
+12-02 07:00:56.719  1435  3200 I ModuleSetMgr: Download of container feature vision.ocr is disabled.
+12-02 07:00:56.725  1598  2994 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-02 07:00:56.726  1598  1944 I AiAiEcho: Predicting[0]:
+12-02 07:00:56.727  1598  1944 I AiAiEcho: EchoTargets:
+12-02 07:00:56.727  1598  1944 I AiAiEcho: Filtered by AiAi flag check:
+12-02 07:00:56.727  1598  1944 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-02 07:00:56.727  4552  4623 V UiAutomation: Init UiAutomation@ec8dc54[id=1, displayId=0, flags=0]
+12-02 07:00:56.728  4552  4583 I UiAutomationPermGranter: Attempting to grant android.permission.POST_NOTIFICATIONS to com.smartkid.app.debug
+12-02 07:00:56.741  1598  1944 I AiAiEcho: Predicting[0]:
+12-02 07:00:56.746  1391  4202 W .gms.persistent: Long monitor contention with owner highpool[3] (1460) at android.content.res.Resources android.app.ResourcesManager.createResources(android.content.res.ResourcesKey, java.lang.ClassLoader, android.app.ResourcesManager$ApkAssetsSupplier)(ResourcesManager.java:1040) waiters=0 in android.content.res.Resources android.app.ResourcesManager.createResources(android.content.res.ResourcesKey, java.lang.ClassLoader, android.app.ResourcesManager$ApkAssetsSupplier) for 165ms
+12-02 07:00:56.747  1730  2218 I A       : NGA disabled due to not being eligible.
+12-02 07:00:56.752  4552  4583 I TestRunner: finished: permissionsAndExactAlarmAvailable(com.smartkid.app.NotificationFlowTest)

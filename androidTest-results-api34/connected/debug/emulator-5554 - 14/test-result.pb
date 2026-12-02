@@ -1,0 +1,62 @@
+
+ñ
+g
+NotificationFlowTestcom.smartkid.app!permissionsAndExactAlarmAvailable2®ÑøÿÄëÍ≥:®ÑøÿÄÈ€ "ÿ
+
+logcatandroid¬
+ø/home/runner/work/smartkid/smartkid/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.smartkid.app.NotificationFlowTest-permissionsAndExactAlarmAvailable.txt"ó
+
+device-infoandroid}
+{/home/runner/work/smartkid/smartkid/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"ò
+
+device-info.meminfoandroidv
+t/home/runner/work/smartkid/smartkid/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"ò
+
+device-info.cpuinfoandroidv
+t/home/runner/work/smartkid/smartkid/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfoÄ
+[
+NotificationFlowTestcom.smartkid.apptestNotificationAppears2©ÑøÿÄå˚):ÆÑøÿ¿Í¸3"Œ
+
+logcatandroid∏
+µ/home/runner/work/smartkid/smartkid/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.smartkid.app.NotificationFlowTest-testNotificationAppears.txt"ó
+
+device-infoandroid}
+{/home/runner/work/smartkid/smartkid/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"ò
+
+device-info.meminfoandroidv
+t/home/runner/work/smartkid/smartkid/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"ò
+
+device-info.cpuinfoandroidv
+t/home/runner/work/smartkid/smartkid/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfoÆ
+r
+NotificationFlowTestcom.smartkid.app.scheduledNotificationWithDoneSnoozeSkipActions2ÆÑøÿ¿ÖÎ6:•ÖøÿÄ∂Â"Â
+
+logcatandroidœ
+Ã/home/runner/work/smartkid/smartkid/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.smartkid.app.NotificationFlowTest-scheduledNotificationWithDoneSnoozeSkipActions.txt"ó
+
+device-infoandroid}
+{/home/runner/work/smartkid/smartkid/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"ò
+
+device-info.meminfoandroidv
+t/home/runner/work/smartkid/smartkid/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"ò
+
+device-info.cpuinfoandroidv
+t/home/runner/work/smartkid/smartkid/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfoÊ
+O
+UiSmokeTestcom.smartkid.appfullAppWalkthrough2•Öøÿ¿√úÅ:≠Öøÿ¿£ı–"¿
+
+logcatandroid™
+ß/home/runner/work/smartkid/smartkid/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.smartkid.app.UiSmokeTest-fullAppWalkthrough.txt"ó
+
+device-infoandroid}
+{/home/runner/work/smartkid/smartkid/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"ò
+
+device-info.meminfoandroidv
+t/home/runner/work/smartkid/smartkid/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"ò
+
+device-info.cpuinfoandroidv
+t/home/runner/work/smartkid/smartkid/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo*˛
+c
+test-results.logOcom.google.testing.platform.runtime.android.driver.AndroidInstrumentationDriverà
+Ö/home/runner/work/smartkid/smartkid/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/testlog/test-results.log 2
+text/plain

@@ -1,0 +1,401 @@
+12-02 07:03:01.053  4552  4583 I TestRunner: started: fullAppWalkthrough(com.smartkid.app.UiSmokeTest)
+12-02 07:03:01.094  4552  4583 I UiAutomationPermGranter: Permission: android.permission.POST_NOTIFICATIONS is already granted!
+12-02 07:03:01.096  4552  4583 W FileTestStorage: Output properties is not supported.
+12-02 07:03:01.097  4552  4583 I Tracing : Tracer added: class androidx.test.platform.tracing.AndroidXTracer
+12-02 07:03:01.129  4552  4552 D EventInjectionStrategy: Creating injection strategy with input manager.
+12-02 07:03:01.135  4552  4552 W rtkid.app.debug: Accessing hidden method Landroid/hardware/input/InputManager;->getInstance()Landroid/hardware/input/InputManager; (unsupported, reflection, allowed)
+12-02 07:03:01.135  4552  4552 W rtkid.app.debug: Accessing hidden method Landroid/hardware/input/InputManager;->injectInputEvent(Landroid/view/InputEvent;I)Z (unsupported, reflection, allowed)
+12-02 07:03:01.135   828   895 D EGL_emulation: app_time_stats: avg=137.14ms min=45.52ms max=267.93ms count=8
+12-02 07:03:01.136   828   828 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-02 07:03:01.136  4552  4552 W rtkid.app.debug: Accessing hidden field Landroid/hardware/input/InputManager;->INJECT_INPUT_EVENT_MODE_WAIT_FOR_FINISH:I (unsupported, reflection, allowed)
+12-02 07:03:01.136   828   828 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-02 07:03:01.142   828   828 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@4b25bd4
+12-02 07:03:01.142   828   828 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@1e3e17d
+12-02 07:03:01.142   828   828 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@694872
+12-02 07:03:01.142   828   828 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@b12c4c3
+12-02 07:03:01.143   828   828 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-02 07:03:01.143   828   828 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-02 07:03:01.143   828   828 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-02 07:03:01.143   828   828 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-02 07:03:01.143   828   828 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@c36140
+12-02 07:03:01.143   828   828 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@2521879
+12-02 07:03:01.143   828   828 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-02 07:03:01.143   828   828 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-02 07:03:01.145   828   892 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-02 07:03:01.160  4552  4552 W rtkid.app.debug: Accessing hidden method Landroid/os/MessageQueue;->next()Landroid/os/Message; (unsupported, reflection, allowed)
+12-02 07:03:01.162  4552  4552 W rtkid.app.debug: Accessing hidden field Landroid/os/MessageQueue;->mMessages:Landroid/os/Message; (unsupported, reflection, allowed)
+12-02 07:03:01.162  4552  4552 W rtkid.app.debug: Accessing hidden method Landroid/os/Message;->recycleUnchecked()V (unsupported, reflection, allowed)
+12-02 07:03:01.163  4552  4583 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@53f01ab]
+12-02 07:03:01.169   828   828 D DLObserver: onDockEvent mDockState = 0
+12-02 07:03:01.169   828   828 D DLObserver: onDockEvent mDockState = 0
+12-02 07:03:01.169   828   828 D DLObserver: onDockEvent mDockState = 0
+12-02 07:03:01.169   828   828 D DLObserver: onDockEvent mDockState = 0
+12-02 07:03:01.169   828   828 D DLObserver: onDockEvent mDockState = 0
+12-02 07:03:01.169   828   828 D DLObserver: onDockEvent mDockState = 0
+12-02 07:03:01.169   828   892 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-02 07:03:01.204   828   892 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-02 07:03:01.205   828   892 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-02 07:03:01.205   828   892 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-02 07:03:01.205   828   892 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-02 07:03:01.217  4552  4583 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-02 07:03:01.402   401   418 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-02 07:03:01.447   521  1502 W WifiService: Permission violation - getConfiguredNetworks not allowed for uid=10118, packageName=com.google.android.settings.intelligence, reason=java.lang.SecurityException: UID 10118 has no location permission
+12-02 07:03:01.454  4552  6740 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-02 07:03:01.455  4552  6740 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-02 07:03:01.458  4552  6740 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-02 07:03:01.460   828   882 D SplashScreenView: Build android.window.SplashScreenView{8bbe3a5 V.E...... ......ID 0,0-0,0}
+12-02 07:03:01.460   828   882 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-02 07:03:01.460   828   882 D SplashScreenView: Branding: view: android.view.View{dfa637a G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-02 07:03:01.509  1607  1607 I GsaVoiceInteractionSrv: Handling ACTION_STOP_HOTWORD
+12-02 07:03:01.515  4552  4552 D LifecycleMonitor: Lifecycle status change: com.smartkid.app.MainActivity@a4f7b38 in: PRE_ON_CREATE
+12-02 07:03:01.519  4552  4552 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-02 07:03:01.533  1607  1968 E HwDetectorWithState: a: 3
+12-02 07:03:01.693  4552  4552 D LifecycleMonitor: Lifecycle status change: com.smartkid.app.MainActivity@a4f7b38 in: CREATED
+12-02 07:03:01.694  4552  4552 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.smartkid.app.MainActivity@a4f7b38
+12-02 07:03:01.695  4552  4552 D LifecycleMonitor: Lifecycle status change: com.smartkid.app.MainActivity@a4f7b38 in: STARTED
+12-02 07:03:01.695  4552  4552 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.smartkid.app.MainActivity@a4f7b38
+12-02 07:03:01.706  4552  4552 D LifecycleMonitor: Lifecycle status change: com.smartkid.app.MainActivity@a4f7b38 in: RESUMED
+12-02 07:03:01.706  4552  4552 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.smartkid.app.MainActivity@a4f7b38
+12-02 07:03:01.810  4552  4552 D CompatibilityChangeReporter: Compat change id reported: 237531167; UID 10192; state: DISABLED
+12-02 07:03:01.811  4552  4552 W OpenGLRenderer: Unknown dataspace 0
+12-02 07:03:01.982  5106  5106 W rules.WifiRx: FenceState currentState is not true
+12-02 07:03:01.988  5106  5106 W rules.WifiRx: FenceState currentState is not true
+12-02 07:03:02.024   401   569 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10192 pid=0
+12-02 07:03:02.024   401   569 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10192 => denied (119 us)
+12-02 07:03:02.024   401   569 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10192 pid=0
+12-02 07:03:02.024   401   569 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10192 => denied (94 us)
+12-02 07:03:02.024   401   569 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10192 pid=0
+12-02 07:03:02.024   401   569 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10192 => denied (74 us)
+12-02 07:03:02.025   401   417 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10192 pid=4552
+12-02 07:03:02.025   401   417 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10192 => denied (733 us)
+12-02 07:03:02.037  4552  6739 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-02 07:03:02.077   135   135 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-02 07:03:02.077  4552  6739 I Gralloc4: mapper 4.x is not supported
+12-02 07:03:02.277   521  1502 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10192 pid=0
+12-02 07:03:02.277   521  1502 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10192 => denied (180 us)
+12-02 07:03:02.277   521  1502 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10192 pid=0
+12-02 07:03:02.277   521  1502 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10192 => denied (13 us)
+12-02 07:03:02.277   521  1502 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10192 pid=0
+12-02 07:03:02.277   521  1502 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10192 => denied (8 us)
+12-02 07:03:02.310   521   539 W ziparchive: Unable to open '/data/app/~~XkF0BdTxuAADC4AgulbeDg==/com.smartkid.app.debug-1ocPw0KBl_fD04L7UEzMRQ==/base.dm': No such file or directory
+12-02 07:03:02.311   521   539 I ActivityTaskManager: Displayed com.smartkid.app.debug/com.smartkid.app.MainActivity for user 0: +1s43ms
+12-02 07:03:02.322  5551  5860 I FontLog : Received query Noto Color Emoji Compat, URI content://com.google.android.gms.fonts [CONTEXT service_id=132 ]
+12-02 07:03:02.324  5551  5860 I FontLog : Query [emojicompat-emoji-font] resolved to {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
+12-02 07:03:02.416  5551  5860 I FontLog : Fetch {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false} end status Status{statusCode=SUCCESS, resolution=null} [CONTEXT service_id=132 ]
+12-02 07:03:02.429  5551  5767 I FontLog : Pulling font file for id = 1, cache size = 1 [CONTEXT service_id=132 ]
+12-02 07:03:02.430   828   881 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@cac1521
+12-02 07:03:02.434  1086  1086 I ActivityThread: Schedule relaunch activity: com.google.android.apps.nexuslauncher.NexusLauncherActivity
+12-02 07:03:02.445  1086  1138 I ImeTracker: com.google.android.apps.nexuslauncher:d1477dfb: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-02 07:03:02.450  1086  2091 D OneSearchSuggestProvider: Shut down the binder channel
+12-02 07:03:02.450  1086  2350 I IPCThreadState: oneway function results for code 2 on binder at 0x73fcea8cb3a0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-02 07:03:02.518   521  2520 I ImeTracker: com.google.android.apps.nexuslauncher:d1477dfb: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-02 07:03:02.528  1730  1826 W earchbox:search: Cleared Reference was only reachable from finalizer (only reported once)
+12-02 07:03:02.532  5551  6614 W ctxmgr  : [NetworkStateProducer] No state change for network connection context [CONTEXT service_id=47 ]
+12-02 07:03:02.534  1086  1086 D b/254119092: clearActivity
+12-02 07:03:02.534  1086  1086 D b/254119092: mActivity and mContext agree taskbarIsPresent=false
+12-02 07:03:02.545  5551  5894 I FontLog : Pulling font file for id = 1, cache size = 1 [CONTEXT service_id=132 ]
+12-02 07:03:02.581  1086  1086 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@3fe1b98
+12-02 07:03:02.619   521  1327 W InputManager-JNI: Input channel object '3f9c873 Splash Screen com.smartkid.app.debug (client)' was disposed without first being removed with the input manager!
+12-02 07:03:02.621  1086  1086 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-02 07:03:02.621  1086  1086 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-02 07:03:02.724   828   828 W TouchableRegionManager: onHeadsUpPinnedModeChanged
+12-02 07:03:02.754   828   895 D EGL_emulation: app_time_stats: avg=494.74ms min=64.42ms max=1596.81ms count=4
+12-02 07:03:02.763  1086  1138 I AiAiSuggestUi: Connecting to system intelligence module.
+12-02 07:03:02.775   828   895 D EGL_emulation: app_time_stats: avg=1639.40ms min=1639.40ms max=1639.40ms count=1
+12-02 07:03:02.812  4552  4552 W rtkid.app.debug: Method boolean androidx.compose.runtime.snapshots.SnapshotStateList.conditionalUpdate(boolean, kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-02 07:03:02.812  4552  4552 W rtkid.app.debug: Common causes for lock verification issues are non-optimized dex code
+12-02 07:03:02.812  4552  4552 W rtkid.app.debug: and incorrect proguard optimizations.
+12-02 07:03:02.813  4552  4552 W rtkid.app.debug: Method boolean androidx.compose.runtime.snapshots.SnapshotStateList.conditionalUpdate$default(androidx.compose.runtime.snapshots.SnapshotStateList, boolean, kotlin.jvm.functions.Function1, int, java.lang.Object) failed lock verification and will run slower.
+12-02 07:03:02.813  4552  4552 W rtkid.app.debug: Method java.lang.Object androidx.compose.runtime.snapshots.SnapshotStateList.mutate(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-02 07:03:02.814  4552  4552 W rtkid.app.debug: Method void androidx.compose.runtime.snapshots.SnapshotStateList.update(boolean, kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-02 07:03:02.814  4552  4552 W rtkid.app.debug: Method void androidx.compose.runtime.snapshots.SnapshotStateList.update$default(androidx.compose.runtime.snapshots.SnapshotStateList, boolean, kotlin.jvm.functions.Function1, int, java.lang.Object) failed lock verification and will run slower.
+12-02 07:03:02.815  1598  1598 I AiAiOverview: Created AiAiContentSuggestionsService.
+12-02 07:03:02.904  1086  2350 I AiAiSuggestUi: Successfully connected to system intelligence:
+12-02 07:03:02.910   828   828 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
+12-02 07:03:02.914  1086  1086 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-02 07:03:02.923  1086  1086 D DeviceSearchAlg: search timeout = %d200
+12-02 07:03:02.925  1086  1086 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-02 07:03:02.925  1086  1086 W BcSmartspaceView: Current card is not present in the Adapter; cannot log.
+12-02 07:03:02.931  1086  1086 I OverviewComponentObserver: updateOverviewTargets: mIsHomeDisabled=false, isDefaultHomeNull=false, mIsDefaultHome=true
+12-02 07:03:02.944   828   828 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@4b25bd4
+12-02 07:03:02.945   828   828 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@1e3e17d
+12-02 07:03:02.947   828   828 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@694872
+12-02 07:03:02.954   828   828 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@b12c4c3
+12-02 07:03:02.955   828   892 D ControlsListingControllerImpl: Unsubscribing callback
+12-02 07:03:02.956  4552  4561 I rtkid.app.debug: Background young concurrent copying GC freed 26481(1915KB) AllocSpace objects, 0(0B) LOS objects, 18% free, 5637KB/6914KB, paused 37.566ms,2.149ms total 409.194ms
+12-02 07:03:02.957   828   892 D ControlsListingControllerImpl: Unsubscribing callback
+12-02 07:03:02.958   828   828 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@c36140
+12-02 07:03:02.958   828   828 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@2521879
+12-02 07:03:02.959   828   892 D ControlsListingControllerImpl: Unsubscribing callback
+12-02 07:03:02.973  1086  1086 D AutofillManager: view is not autofillable - activity denied for autofill
+12-02 07:03:03.020  1086  1086 I ContentCaptureHelper: Setting logging level to DEBUG
+12-02 07:03:03.020  1086  1086 D ContentCaptureManager: setFlushViewTreeAppearingEventDisabled(): setting to false
+12-02 07:03:03.020  1086  1086 D ContentCaptureManager: updateWindowAttributes(): window flags=-2137980672
+12-02 07:03:03.023  4552  4552 D CompatibilityChangeReporter: Compat change id reported: 289878283; UID 10192; state: ENABLED
+12-02 07:03:03.025  1598  1598 I AiAiEcho: SearchContextManagerImpl::setSearchContext resultTypes=[141151] extras=[Bundle[mParcelledData.dataSize=684]] sessionId=[com.google.android.apps.nexuslauncher:5ff5779c-2347-4103-92a6-0635fb561551,0]
+12-02 07:03:03.030  1086  1086 D ContentCaptureManager: updateWindowAttributes(): window flags=-2137980672
+12-02 07:03:03.040  1086  1086 I Choreographer: Skipped 34 frames!  The application may be doing too much work on its main thread.
+12-02 07:03:03.045  1598  2045 I AiAiStatsd: Successfully logged feature usage for VISUAL_CORTEX.
+12-02 07:03:03.045  1086  1138 D SearchTargetUtil:  query= size=1
+12-02 07:03:03.045  1086  1138 D SearchTargetUtil: layoutType=icon_row resultType=4096 packageName= extras=Bundle{icon_container_enabled=true,zero_state_all_apps_web_suggest_count=3,rank=1.0,key_ipc_start=194688,hide_subtitle=true,zero_state_qsb_web_suggest_count=10,}ParentID: null targetID: SESSION_INFO:0::zero_state_flags
+12-02 07:03:03.063  1086  1138 I ImeTracker: com.google.android.apps.nexuslauncher:346615a: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-02 07:03:03.067   521  2432 I ImeTracker: com.google.android.apps.nexuslauncher:346615a: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-02 07:03:03.068  1086  1138 I ImeTracker: com.google.android.apps.nexuslauncher:fcb68af9: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-02 07:03:03.069   521  2530 I ImeTracker: com.google.android.apps.nexuslauncher:fcb68af9: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-02 07:03:03.082  1086  1086 W BcSmartspaceCard: No title view to update
+12-02 07:03:03.083  1086  1086 I BcSmartspaceCard: setFormattedContentDescription: text=null, iconDescription=null, contentDescription=null
+12-02 07:03:03.108  1086  1086 D TISBindHelper: TIS service connected
+12-02 07:03:03.108  1086  1086 D b/254119092: Set mActivity=com.google.android.apps.nexuslauncher.NexusLauncherActivity@d110a1f
+12-02 07:03:03.108  1086  1086 D b/254119092: mActivity and mContext agree taskbarIsPresent=false
+12-02 07:03:03.108  1086  1086 D MainContentCaptureSession: handleScheduleFlush(act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=1 (WAITING_FOR_SERVER), disabled=false], reason=FORCE_FLUSH): not a timeout reason because mDirectServiceInterface is not ready yet
+12-02 07:03:03.131  1607  1607 I GsaVoiceInteractionSrv: Handling ACTION_START_HOTWORD
+12-02 07:03:03.133  1607  2017 I GsaVoiceInteractionSrv: disregardVoiceMatch: false
+12-02 07:03:03.133  1607  2017 I GsaVoiceInteractionSrv: Cannot start hotword, hotword has been explicitly disabled.
+12-02 07:03:03.165  1730  1730 I A       : Constructor was called
+12-02 07:03:03.170  1730  1730 I A       : No savedInstanceState.
+12-02 07:03:03.170  1730  1730 I A       : makeRequest: subscribing to new source
+12-02 07:03:03.172  1730  1730 I A       : OnCreate Was Called
+12-02 07:03:03.172  1730  1730 I A       : getMinusOnePromotion
+12-02 07:03:03.190  1730  2277 I A       : #enqueuePeriodicJob: running = false
+12-02 07:03:03.191  1730  2277 I A       : #scheduledRefresh: enable_prod_refresh is true but we have no valid refresh schedule
+12-02 07:03:03.202  1730  2277 I A       : loading data on surface MinusOne.
+12-02 07:03:03.206  1730  1825 I earchbox:search: JIT allocated 64KB for compiled code of java.lang.Object com.google.android.apps.gsa.binaries.velvet.app.ala.e()
+12-02 07:03:03.207  1730  1730 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@297da1c
+12-02 07:03:03.215   521  1691 W InputManager-JNI: Input channel object 'acf525f com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity (client)' was disposed without first being removed with the input manager!
+12-02 07:03:03.218  1607  1607 I GsaVoiceInteractionSrv: Handling ACTION_STOP_HOTWORD
+12-02 07:03:03.218  1607  2079 E HwDetectorWithState: a: 3
+12-02 07:03:03.222  1730  1730 I A       : onApplyWindowInsets: systemWindowInsets=Insets{left=0, top=128, right=0, bottom=63}
+12-02 07:03:03.222  1730  1730 I A       : onApplyWindowInsets: systemWindowInsets=Insets{left=0, top=128, right=0, bottom=63}
+12-02 07:03:03.238  1730  2217 W A       : Didn't find the session (MAIN_FEED, true)
+12-02 07:03:03.238  1730  2217 W A       : Didn't find the session (MAIN_FEED, false)
+12-02 07:03:03.244  1730  1730 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@f57a662
+12-02 07:03:03.244   521  1691 W InputManager-JNI: Input channel object '7eba576 Acetone (client)' was disposed without first being removed with the input manager!
+12-02 07:03:03.255  1730  2273 W A       : RenderableStreamDataSource#loadData - failed precheck
+12-02 07:03:03.255  1730  2273 W A       : DiscoverPrecheckException(precheckFailureReason=com.google.android.apps.search.googleapp.discover.w.a.c@4676abd)
+12-02 07:03:03.255  1730  2273 W A       : 	at com.google.android.apps.search.googleapp.discover.w.bb.d(PG:16)
+12-02 07:03:03.255  1730  2273 W A       : 	at com.google.android.apps.search.googleapp.discover.w.ap.invokeSuspend(PG:5)
+12-02 07:03:03.255  1730  2273 W A       : 	at com.google.android.apps.search.googleapp.discover.w.ap.invoke(PG:1)
+12-02 07:03:03.255  1730  2273 W A       : 	at kotlinx.coroutines.f.b.a(PG:1)
+12-02 07:03:03.255  1730  2273 W A       : 	at kotlinx.coroutines.m.a(PG:11)
+12-02 07:03:03.255  1730  2273 W A       : 	at com.google.android.apps.search.googleapp.discover.v.bb.f(PG:2)
+12-02 07:03:03.255  1730  2273 W A       : 	at com.google.android.apps.search.googleapp.discover.v.bb.d(PG:15)
+12-02 07:03:03.255  1730  2273 W A       : 	at com.google.android.apps.search.googleapp.discover.v.an.invokeSuspend(PG:1)
+12-02 07:03:03.255  1730  2273 W A       : 	at i.c.b.a.a.resumeWith(PG:4)
+12-02 07:03:03.255  1730  2273 W A       : 	at kotlinx.coroutines.ea.mn(PG:6)
+12-02 07:03:03.255  1730  2273 W A       : 	at kotlinx.coroutines.a.resumeWith(PG:3)
+12-02 07:03:03.255  1730  2273 W A       : 	at i.c.b.a.a.resumeWith(PG:9)
+12-02 07:03:03.255  1730  2273 W A       : 	at kotlinx.coroutines.bk.run(PG:14)
+12-02 07:03:03.255  1730  2273 W A       : 	at com.google.apps.tiktok.coroutines.f.run(PG:1)
+12-02 07:03:03.255  1730  2273 W A       : 	at com.google.android.libraries.i.ae.run(PG:1)
+12-02 07:03:03.255  1730  2273 W A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-02 07:03:03.255  1730  2273 W A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-02 07:03:03.255  1730  2273 W A       : 	at com.google.android.libraries.i.k.run(PG:2)
+12-02 07:03:03.255  1730  2273 W A       : 	at com.google.android.libraries.i.p.run(PG:4)
+12-02 07:03:03.255  1730  2273 W A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-02 07:03:03.302  1730  1825 I earchbox:search: JIT allocated 50KB for compiled code of java.lang.Object com.google.android.apps.gsa.binaries.velvet.app.mw.a()
+12-02 07:03:03.317  1730  1825 I earchbox:search: JIT allocated 65KB for compiled code of java.lang.Object com.google.android.apps.gsa.binaries.velvet.app.ala.d()
+12-02 07:03:03.565  4552  4552 I ImeTracker: com.smartkid.app.debug:2b9b3680: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT_BY_INSETS_API
+12-02 07:03:03.565  4552  4552 D InsetsController: show(ime(), fromIme=false)
+12-02 07:03:03.566  4552  4552 I ImeTracker: com.smartkid.app.debug:2b9b3680: onFailed at PHASE_CLIENT_REQUEST_IME_SHOW
+12-02 07:03:03.891  4552  4552 I ImeTracker: com.smartkid.app.debug:48cca102: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-02 07:03:03.892  4552  4552 I ImeTracker: com.smartkid.app.debug:48cca102: onFailed at PHASE_CLIENT_VIEW_SERVED
+12-02 07:03:03.892  4552  4552 I ImeTracker: com.smartkid.app.debug:fae0ea24: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+12-02 07:03:03.892  4552  4552 I ImeTracker: com.smartkid.app.debug:fae0ea24: onFailed at PHASE_CLIENT_VIEW_SERVED
+12-02 07:03:03.892  4552  4552 I ImeTracker: com.smartkid.app.debug:fae0ea24: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-02 07:03:03.893   521  2530 I ImeTracker: com.smartkid.app.debug:fae0ea24: setFinished on previously finished token at PHASE_CLIENT_APPLY_ANIMATION with STATUS_CANCEL
+12-02 07:03:04.095  4552  4597 I SmartKidAlarm: rescheduleAll: 29 jadwal
+12-02 07:03:04.229  4228  4228 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_EXECUTE_QUEUED_CountryCodeDetectorAction elapsedRealTime: 195880 currentTimeMillis: 1796194984229
+12-02 07:03:04.229  4228  4228 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_EXECUTE_QUEUED_SelfParticipantsRefreshAction elapsedRealTime: 195880 currentTimeMillis: 1796194984229
+12-02 07:03:04.229  4228  4331 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_BACKGROUND_QUEUED_CountryCodeDetectorAction elapsedRealTime: 195880 currentTimeMillis: 1796194984229
+12-02 07:03:04.229  4228  4331 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_BACKGROUND_QUEUED_SelfParticipantsRefreshAction elapsedRealTime: 195880 currentTimeMillis: 1796194984229
+12-02 07:03:04.231  4228  4349 I Bugle   : CountryCodeDetector: updateMainDeviceCountry from default subscription network country. detected country: us
+12-02 07:03:04.231  4228  4349 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_RESPONSE_QUEUED_CountryCodeDetectorAction elapsedRealTime: 195882 currentTimeMillis: 1796194984231
+12-02 07:03:04.231  4228  4349 I BugleDataModel: ParticipantRefresh: ContactContentObserver created
+12-02 07:03:04.231  4228  4349 I BugleDataModel: ParticipantFullRefresh: Start participant refresh. refreshMode: SELF_ONLY
+12-02 07:03:04.235  4228  4349 I BugleDataModel: SelfParticipantsData#refreshSelfParticipantList([1])
+12-02 07:03:04.237  4228  4349 I BugleDataModel: SelfParticipantsData#findSelfParticipantForSim cant find self by serial for sub=1
+12-02 07:03:04.239  4228  4349 I BugleDataModel: SelfParticipantsData: insertSelfParticipant. participantId: 2, selfParticipantId: 2, subId: 1
+12-02 07:03:04.243  4228  4349 I Bugle   : CountryCodeDetector: updateMainDeviceCountry from default subscription network country. detected country: us
+12-02 07:03:04.256  4228  4349 I BugleDataModel: SubscriptionsTracker bindToTrackingMap bound participants: [ParticipantId=1 subId=-1, ParticipantId=2 subId=1]
+12-02 07:03:04.296  4228  4349 I BugleDataModel: ParticipantFullRefresh: Number of participants refreshed: 2
+12-02 07:03:04.299  4228  4349 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_RESPONSE_QUEUED_SelfParticipantsRefreshAction elapsedRealTime: 195950 currentTimeMillis: 1796194984299
+12-02 07:03:04.301  4228  4281 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+12-02 07:03:04.579  4552  6739 D EGL_emulation: app_time_stats: avg=249.45ms min=6.32ms max=1185.40ms count=9
+12-02 07:03:04.656  4552  4552 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-02 07:03:04.656  4552  4552 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-02 07:03:05.712  4552  6739 D EGL_emulation: app_time_stats: avg=111.39ms min=17.86ms max=301.12ms count=10
+12-02 07:03:06.019   471  4768 D BufferPoolAccessor2.0: bufferpool2 0x782b3b4302e8 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 2/4 (fetch/transfer)
+12-02 07:03:06.019   471  4768 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-02 07:03:06.019   480   826 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+12-02 07:03:06.302  4228  4228 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_EXECUTE_QUEUED_GenericWorkerQueueAction elapsedRealTime: 197953 currentTimeMillis: 1796194986302
+12-02 07:03:06.302  4228  4349 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_BACKGROUND_QUEUED_GenericWorkerQueueAction elapsedRealTime: 197953 currentTimeMillis: 1796194986302
+12-02 07:03:06.304  4228  4351 I BugleJobs: GenericWorkerQueueAction: Work found
+12-02 07:03:06.306  4228  4368 I BugleJobs: GenericWorkerQueueAction: Rescheduling immediately to continue processing since we didn't yet reach the end.
+12-02 07:03:06.310  4228  4351 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_RESPONSE_QUEUED_GenericWorkerQueueAction elapsedRealTime: 197961 currentTimeMillis: 1796194986310
+12-02 07:03:06.315  4228  4228 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_EXECUTE_QUEUED_GenericWorkerQueueAction elapsedRealTime: 197966 currentTimeMillis: 1796194986315
+12-02 07:03:06.316  4228  4368 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_BACKGROUND_QUEUED_GenericWorkerQueueAction elapsedRealTime: 197967 currentTimeMillis: 1796194986316
+12-02 07:03:06.317  4228  4351 I BugleJobs: GenericWorkerQueueAction: Bailing early, no work found, no failed work found
+12-02 07:03:06.317  4228  4351 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_RESPONSE_QUEUED_GenericWorkerQueueAction elapsedRealTime: 197968 currentTimeMillis: 1796194986317
+12-02 07:03:06.323  4228  4281 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+12-02 07:03:06.327  5621  6783 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: vision.ocr:-1
+12-02 07:03:06.340  5621  6783 I ChimeraConfigurator: Detected pending changes for urgent request: [vision.ocr]. Pending module sets: container:2318189190800+mlkit.ocr.common,tflite_dynamite:2640104055100800+tflite_dynamite,vision_ocr:2316024025100000+vision.ocr
+12-02 07:03:06.350  5621  6783 I GmsDebugLogger: [73] 1801
+12-02 07:03:06.351  5621  6783 W ZappDownloader: No successful module downloads for requested features [vision.ocr].
+12-02 07:03:06.351  5621  6783 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-02 07:03:06.352  5621  6783 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+12-02 07:03:06.352  5621  6783 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-02 07:03:06.353  5621  6778 W Vision  : Request for optional module download of ocr failed. Request again.
+12-02 07:03:06.353  5621  6778 W Vision  : Would have logged:
+12-02 07:03:06.353  5621  6778 W Vision  : # dsae@37884fe7
+12-02 07:03:06.353  5621  6778 I Vision  : Schedule retrying download ocr at 198004 with backoff 40 seconds
+12-02 07:03:06.359  5551  6614 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.icing.indexapi.OneoffRebuildIndexService started execution. cause:4 exec_start_elapsed_seconds: 197 [CONTEXT service_id=218 ]
+12-02 07:03:06.382  1730  1730 I A       : Received index update request from Icing
+12-02 07:03:06.397  5551  6326 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.icing.indexapi.OneoffRebuildIndexService finished executing. cause:4 result: 1 elapsed_millis: 62 uptime_millis: 62 exec_start_elapsed_seconds: 197 [CONTEXT service_id=218 ]
+12-02 07:03:06.413  5551  6614 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.auth.account.be.legacy.AuthCronService started execution. cause:5 exec_start_elapsed_seconds: 198 [CONTEXT service_id=218 ]
+12-02 07:03:06.434  5551  6755 V NFC     : this device does not have NFC support
+12-02 07:03:06.437  5551  6326 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 198 [CONTEXT service_id=218 ]
+12-02 07:03:06.438  5551  6755 W TapAndPay: NfcAdapter is null while obtaining CardEmulation instance. [CONTEXT service_id=79 ]
+12-02 07:03:06.438  5551  6755 W TapAndPay: java.lang.NullPointerException: NfcAdapter is null
+12-02 07:03:06.438  5551  6755 W TapAndPay: 	at android.nfc.cardemulation.CardEmulation.getInstance(CardEmulation.java:152)
+12-02 07:03:06.438  5551  6755 W TapAndPay: 	at cdoy.<init>(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-02 07:03:06.438  5551  6755 W TapAndPay: 	at com.google.android.gms.tapandpay.hce.task.TapAndPayAidRegistrationTaskOperation.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-02 07:03:06.438  5551  6755 W TapAndPay: 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-02 07:03:06.438  5551  6755 W TapAndPay: 	at avzs.call(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-02 07:03:06.438  5551  6755 W TapAndPay: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-02 07:03:06.438  5551  6755 W TapAndPay: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-02 07:03:06.438  5551  6755 W TapAndPay: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-02 07:03:06.438  5551  6755 W TapAndPay: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-02 07:03:06.438  5551  6755 W TapAndPay: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-02 07:03:06.438  5551  6755 W TapAndPay: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-02 07:03:06.438  5551  6755 W TapAndPay: 	at java.lang.Thread.run(Thread.java:1012)
+12-02 07:03:06.452  5551  6755 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 3 elapsed_millis: 31 uptime_millis: 31 exec_start_elapsed_seconds: 198 [CONTEXT service_id=218 ]
+12-02 07:03:06.463   335  6788 I resolv  : GetAddrInfoHandler::run: {101 786533 101 983141 10131 0}
+12-02 07:03:06.464  3099  6786 D TrafficStats: tagSocket(114) with statsTag=0x1809, statsUid=-1
+12-02 07:03:06.466  3099  3099 W binder:3099_A: type=1400 audit(0.0:131): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=292 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-02 07:03:06.473  3099  6786 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-02 07:03:06.477  3099  6786 W libc    : Access denied finding property "service.adb.tls.port"
+12-02 07:03:06.470  3099  3099 W binder:3099_A: type=1400 audit(0.0:132): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=60 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-02 07:03:06.484  5551  5739 W GmsUrlRequestImpl: Content-Type header is overwritten.
+12-02 07:03:06.486   335  6789 I resolv  : GetAddrInfoHandler::run: {101 786533 101 983141 10131 0}
+12-02 07:03:06.487   335  6790 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-02 07:03:06.488   335  6790 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x71e9c864a950
+12-02 07:03:06.488   335  6790 I resolv  : doQuery: rcode=0, ancount=8, return value=264
+12-02 07:03:06.489   335  6791 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-02 07:03:06.489   335  6791 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x71ea5864fb90
+12-02 07:03:06.489   335  6791 I resolv  : doQuery: rcode=0, ancount=8, return value=168
+12-02 07:03:06.490  5551  5836 D TrafficStats: tagSocket(190) with statsTag=0x401, statsUid=10131
+12-02 07:03:06.521  5551  5739 W GLSUser : [AppCertManager] Exception while requesting key:
+12-02 07:03:06.521  5551  5739 W GLSUser : java.util.concurrent.ExecutionException: avvw: Parse Proto Exception.
+12-02 07:03:06.521  5551  5739 W GLSUser : 	at dlnv.s(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-02 07:03:06.521  5551  5739 W GLSUser : 	at dlnv.get(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-02 07:03:06.521  5551  5739 W GLSUser : 	at oub.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):78)
+12-02 07:03:06.521  5551  5739 W GLSUser : 	at otz.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-02 07:03:06.521  5551  5739 W GLSUser : 	at otu.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-02 07:03:06.521  5551  5739 W GLSUser : 	at otx.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-02 07:03:06.521  5551  5739 W GLSUser : 	at lzq.call(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-02 07:03:06.521  5551  5739 W GLSUser : 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-02 07:03:06.521  5551  5739 W GLSUser : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-02 07:03:06.521  5551  5739 W GLSUser : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-02 07:03:06.521  5551  5739 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-02 07:03:06.521  5551  5739 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-02 07:03:06.521  5551  5739 W GLSUser : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-02 07:03:06.521  5551  5739 W GLSUser : 	at java.lang.Thread.run(Thread.java:1012)
+12-02 07:03:06.521  5551  5739 W GLSUser : Caused by: avvw: Parse Proto Exception.
+12-02 07:03:06.521  5551  5739 W GLSUser : 	at avwn.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-02 07:03:06.521  5551  5739 W GLSUser : 	at avxk.onSucceeded(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-02 07:03:06.521  5551  5739 W GLSUser : 	at jf.onSucceeded(:com.google.android.gms.dynamite_cronetdynamite@231818047@23.18.18 (190800-0):0)
+12-02 07:03:06.521  5551  5739 W GLSUser : 	at ie.run(:com.google.android.gms.dynamite_cronetdynamite@231818047@23.18.18 (190800-0):4)
+12-02 07:03:06.521  5551  5739 W GLSUser : 	... 6 more
+12-02 07:03:06.521  5551  5739 W GLSUser : Caused by: dzfz: Protocol message contained an invalid tag (zero).
+12-02 07:03:06.521  5551  5739 W GLSUser : 	at dzdb.k(:com.google.android.gms@231818047@23.18.18 (190800-535401451):13)
+12-02 07:03:06.521  5551  5739 W GLSUser : 	at dzha.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):47)
+12-02 07:03:06.521  5551  5739 W GLSUser : 	at dzha.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):45)
+12-02 07:03:06.521  5551  5739 W GLSUser : 	at dzfd.A(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-02 07:03:06.521  5551  5739 W GLSUser : 	at dzex.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-02 07:03:06.521  5551  5739 W GLSUser : 	at dzcx.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-02 07:03:06.521  5551  5739 W GLSUser : 	at dzcx.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-02 07:03:06.521  5551  5739 W GLSUser : 	at dzcx.n(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-02 07:03:06.521  5551  5739 W GLSUser : 	at avwn.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-02 07:03:06.521  5551  5739 W GLSUser : 	at avwn.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-02 07:03:06.521  5551  5739 W GLSUser : 	... 9 more
+12-02 07:03:06.528  5551  6326 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.auth.account.be.legacy.AuthCronService finished executing. cause:5 result: 3 elapsed_millis: 116 uptime_millis: 116 exec_start_elapsed_seconds: 198 [CONTEXT service_id=218 ]
+12-02 07:03:06.611   828   828 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-02 07:03:06.714  4552  6739 D EGL_emulation: app_time_stats: avg=111.19ms min=33.59ms max=231.38ms count=9
+12-02 07:03:07.019   471  4768 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+12-02 07:03:07.019   480   826 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+12-02 07:03:07.787  4552  6739 D EGL_emulation: app_time_stats: avg=134.13ms min=35.45ms max=563.52ms count=8
+12-02 07:03:08.098  4552  4552 I ImeTracker: com.smartkid.app.debug:86ba9edf: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT_BY_INSETS_API
+12-02 07:03:08.099  4552  4552 D InsetsController: show(ime(), fromIme=false)
+12-02 07:03:08.099  4552  4552 I ImeTracker: com.smartkid.app.debug:86ba9edf: onFailed at PHASE_CLIENT_REQUEST_IME_SHOW
+12-02 07:03:08.555  1015  1286 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-02 07:03:08.556  1015  1286 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-02 07:03:08.567  4552  4552 I ImeTracker: com.smartkid.app.debug:2fbbfccd: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-02 07:03:08.567  4552  4552 I ImeTracker: com.smartkid.app.debug:2fbbfccd: onFailed at PHASE_CLIENT_VIEW_SERVED
+12-02 07:03:08.568  4552  4552 I ImeTracker: com.smartkid.app.debug:1e88cee6: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+12-02 07:03:08.568  4552  4552 I ImeTracker: com.smartkid.app.debug:1e88cee6: onFailed at PHASE_CLIENT_VIEW_SERVED
+12-02 07:03:08.568   521  1691 I ImeTracker: com.smartkid.app.debug:1e88cee6: setFinished on previously finished token at PHASE_CLIENT_APPLY_ANIMATION with STATUS_CANCEL
+12-02 07:03:08.568  4552  4552 I ImeTracker: com.smartkid.app.debug:1e88cee6: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-02 07:03:08.867  4552  6739 D EGL_emulation: app_time_stats: avg=119.96ms min=39.65ms max=245.07ms count=9
+12-02 07:03:09.002  4552  4552 D LifecycleMonitor: Lifecycle status change: com.smartkid.app.MainActivity@a4f7b38 in: PAUSED
+12-02 07:03:09.002  4552  4552 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.smartkid.app.MainActivity@a4f7b38
+12-02 07:03:09.003   828   882 D SplashScreenView: Build android.window.SplashScreenView{9aa16ab V.E...... ......ID 0,0-0,0}
+12-02 07:03:09.003   828   882 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-02 07:03:09.003   828   882 D SplashScreenView: Branding: view: android.view.View{395f108 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-02 07:03:09.031   401   401 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-02 07:03:09.037   336   336 D Zygote  : Forked child process 6794
+12-02 07:03:09.120  6794  6794 I .app.debug.test: Late-enabling -Xcheck:jni
+12-02 07:03:09.137  6794  6794 I .app.debug.test: Using CollectorTypeCC GC.
+12-02 07:03:09.138  6794  6794 W .app.debug.test: Unexpected CPU variant for x86: x86_64.
+12-02 07:03:09.138  6794  6794 W .app.debug.test: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-02 07:03:09.177   420   430 I adbd    : jdwp connection from 6794
+12-02 07:03:09.220  6794  6794 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10193; state: ENABLED
+12-02 07:03:09.221  6794  6794 D CompatibilityChangeReporter: Compat change id reported: 242716250; UID 10193; state: ENABLED
+12-02 07:03:09.224   392   392 I android.hardware.power-service.example: Power isModeSupported: 6
+12-02 07:03:09.226  6794  6794 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+12-02 07:03:09.254  6794  6794 D nativeloader: Configuring clns-6 for other apk /system/framework/android.test.mock.jar. target_sdk_version=35, uses_libraries=ALL, library_path=/data/app/~~BdEdwTLeyXiGhRNxNTslwQ==/com.smartkid.app.debug.test-7qjNjkXVSSID3O2VikgCFg==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.smartkid.app.debug.test
+12-02 07:03:09.259  6794  6794 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+12-02 07:03:09.262  6794  6794 D nativeloader: Configuring clns-7 for other apk /system/framework/android.test.runner.jar. target_sdk_version=35, uses_libraries=ALL, library_path=/data/app/~~BdEdwTLeyXiGhRNxNTslwQ==/com.smartkid.app.debug.test-7qjNjkXVSSID3O2VikgCFg==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.smartkid.app.debug.test
+12-02 07:03:09.263  6794  6794 W ziparchive: Unable to open '/data/app/~~BdEdwTLeyXiGhRNxNTslwQ==/com.smartkid.app.debug.test-7qjNjkXVSSID3O2VikgCFg==/base.dm': No such file or directory
+12-02 07:03:09.263  6794  6794 W ziparchive: Unable to open '/data/app/~~BdEdwTLeyXiGhRNxNTslwQ==/com.smartkid.app.debug.test-7qjNjkXVSSID3O2VikgCFg==/base.dm': No such file or directory
+12-02 07:03:09.283  6794  6794 D nativeloader: Configuring clns-8 for other apk /data/app/~~BdEdwTLeyXiGhRNxNTslwQ==/com.smartkid.app.debug.test-7qjNjkXVSSID3O2VikgCFg==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~BdEdwTLeyXiGhRNxNTslwQ==/com.smartkid.app.debug.test-7qjNjkXVSSID3O2VikgCFg==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.smartkid.app.debug.test
+12-02 07:03:09.301  6794  6794 V GraphicsEnvironment: Currently set values for:
+12-02 07:03:09.301  6794  6794 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-02 07:03:09.301  6794  6794 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-02 07:03:09.302  6794  6794 V GraphicsEnvironment: ANGLE GameManagerService for com.smartkid.app.debug.test: false
+12-02 07:03:09.302  6794  6794 V GraphicsEnvironment: com.smartkid.app.debug.test is not listed in per-application setting
+12-02 07:03:09.302  6794  6794 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-02 07:03:09.335  6794  6815 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-02 07:03:09.336  6794  6815 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-02 07:03:09.338  6794  6815 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-02 07:03:09.343  6794  6794 D CompatibilityChangeReporter: Compat change id reported: 237531167; UID 10193; state: DISABLED
+12-02 07:03:09.353  4552  4552 D LifecycleMonitor: Lifecycle status change: com.smartkid.app.MainActivity@a4f7b38 in: STOPPED
+12-02 07:03:09.353  4552  4552 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.smartkid.app.MainActivity@a4f7b38
+12-02 07:03:09.355  6794  6794 W OpenGLRenderer: Unknown dataspace 0
+12-02 07:03:09.398   401   401 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-02 07:03:09.400   401   569 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10193 pid=0
+12-02 07:03:09.400   401   569 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10193 => denied (1560 us)
+12-02 07:03:09.414   401   569 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10193 pid=0
+12-02 07:03:09.414   401   418 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10193 pid=6794
+12-02 07:03:09.415   401   418 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10193 => denied (14787 us)
+12-02 07:03:09.415   401   569 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10193 => denied (14590 us)
+12-02 07:03:09.415   401   569 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10193 pid=0
+12-02 07:03:09.415   401   418 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10193 pid=6794
+12-02 07:03:09.415   401   569 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10193 => denied (119 us)
+12-02 07:03:09.415   401   418 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10193 => denied (117 us)
+12-02 07:03:09.455  6794  6813 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-02 07:03:09.483   135   135 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-02 07:03:09.488  6794  6813 I Gralloc4: mapper 4.x is not supported
+12-02 07:03:09.545  4552  4552 D LifecycleMonitor: Lifecycle status change: com.smartkid.app.MainActivity@a4f7b38 in: DESTROYED
+12-02 07:03:09.545  4552  4552 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-02 07:03:09.545  4552  4552 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@533bb82
+12-02 07:03:09.567  4552  4583 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@53f01ab]
+12-02 07:03:09.675   521  1492 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10193 pid=0
+12-02 07:03:09.685   521  1492 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10193 => denied (9971 us)
+12-02 07:03:09.685   521  1492 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10193 pid=0
+12-02 07:03:09.685   521  1492 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10193 => denied (33 us)
+12-02 07:03:09.685   521  1492 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10193 pid=0
+12-02 07:03:09.685   521  1492 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10193 => denied (9 us)
+12-02 07:03:09.686   521  1492 W InputManager-JNI: Input channel object '7c952b6 com.smartkid.app.debug/com.smartkid.app.MainActivity (client)' was disposed without first being removed with the input manager!
+12-02 07:03:09.708   521  1628 W AppSearchIcing: icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-02 07:03:09.714  1086  2091 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=z1{delegate=s1{logId=9, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=X1.T@95a29fe
+12-02 07:03:09.763  4552  4583 I TestRunner: finished: fullAppWalkthrough(com.smartkid.app.UiSmokeTest)
