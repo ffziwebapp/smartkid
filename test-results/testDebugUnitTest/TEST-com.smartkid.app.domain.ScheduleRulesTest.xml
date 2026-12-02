@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.smartkid.app.domain.ScheduleRulesTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-12-02T06:59:03" hostname="runnervm3lb7s" time="0.084">
+  <properties/>
+  <testcase name="endDateTimeHandlesOvernight" classname="com.smartkid.app.domain.ScheduleRulesTest" time="0.018"/>
+  <testcase name="occurrencesSortedAndMergedWithLogs" classname="com.smartkid.app.domain.ScheduleRulesTest" time="0.046"/>
+  <testcase name="noTriggerWhenNotifyOffOrPastOneTime" classname="com.smartkid.app.domain.ScheduleRulesTest" time="0.002"/>
+  <testcase name="nextTriggerMovesToNextOccurrenceAfterStart" classname="com.smartkid.app.domain.ScheduleRulesTest" time="0.007"/>
+  <testcase name="nextTriggerSameDayWhenBeforeStart" classname="com.smartkid.app.domain.ScheduleRulesTest" time="0.001"/>
+  <testcase name="oneTimeOccursOnlyOnItsDate" classname="com.smartkid.app.domain.ScheduleRulesTest" time="0.0"/>
+  <testcase name="formatting" classname="com.smartkid.app.domain.ScheduleRulesTest" time="0.0"/>
+  <testcase name="remindBeforeCanCrossMidnight" classname="com.smartkid.app.domain.ScheduleRulesTest" time="0.0"/>
+  <testcase name="weeklyWeekdaysOccursMondayNotSaturday" classname="com.smartkid.app.domain.ScheduleRulesTest" time="0.0"/>
+  <testcase name="repeatingNotBeforeCreatedAndNotAfterDeleted" classname="com.smartkid.app.domain.ScheduleRulesTest" time="0.0"/>
+  <testcase name="nextTriggerSkipsWeekend" classname="com.smartkid.app.domain.ScheduleRulesTest" time="0.0"/>
+  <testcase name="nextTriggerSkipsClosedOccurrence" classname="com.smartkid.app.domain.ScheduleRulesTest" time="0.006"/>
+  <testcase name="remindBeforeShiftsTrigger" classname="com.smartkid.app.domain.ScheduleRulesTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

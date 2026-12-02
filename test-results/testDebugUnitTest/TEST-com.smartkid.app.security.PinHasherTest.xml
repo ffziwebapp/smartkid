@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.smartkid.app.security.PinHasherTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-02T06:59:03" hostname="runnervm3lb7s" time="0.318">
+  <properties/>
+  <testcase name="hashIsNotPlaintextAndSalted" classname="com.smartkid.app.security.PinHasherTest" time="0.207"/>
+  <testcase name="formatValidation" classname="com.smartkid.app.security.PinHasherTest" time="0.001"/>
+  <testcase name="verifyCorrectAndWrongPin" classname="com.smartkid.app.security.PinHasherTest" time="0.109"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
