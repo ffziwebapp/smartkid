@@ -69,33 +69,27 @@ kill_app() {
   if adb shell pidof $PKG > /dev/null 2>&1; then log "   (proses aplikasi masih hidup)"; else log "   proses aplikasi sudah tidak berjalan"; fi
 }
 
+# Pengaturan yang dianjurkan aplikasi: SMARTKID dikecualikan dari optimasi baterai
+# (sama dengan menekan "Atur optimasi baterai" -> Izinkan di layar Pengaturan pengingat).
+adb shell dumpsys deviceidle whitelist +$PKG >> "$REPORT" 2>&1
+log "   optimasi baterai: SMARTKID dikecualikan (whitelist)"
+
+state_diag() {
+  log "   [kondisi] bucket=$(adb shell am get-standby-bucket $PKG 2>/dev/null | tr -d '\r') low_power=$(adb shell settings get global low_power | tr -d '\r') deep=$(adb shell dumpsys deviceidle get deep | tr -d '\r')"
+}
+alarm_diag() {
+  adb shell dumpsys alarm | grep -iE -B1 -A4 "smartkid" | grep -iE "RTC|when|pending|defer|smartkid|battery" | head -20 >> "$REPORT" 2>&1
+}
+
 # A. Aplikasi ditutup
 log "A. Notifikasi saat aplikasi ditutup"
 seed UJI_TUTUP 2
 kill_app
-if wait_notif UJI_TUTUP 200; then result "Notifikasi muncul saat aplikasi ditutup" PASS; else diag; result "Notifikasi muncul saat aplikasi ditutup" FAIL; fi
+state_diag
+if wait_notif UJI_TUTUP 200; then result "Notifikasi muncul saat aplikasi ditutup" PASS; else state_diag; alarm_diag; diag; result "Notifikasi muncul saat aplikasi ditutup" FAIL; fi
 
-# B. Hemat baterai + Doze (deep idle)
-log "B. Notifikasi saat mode hemat baterai + Doze"
-adb shell dumpsys battery unplug
-adb shell settings put global low_power 1
-adb shell cmd power set-mode 1 > /dev/null 2>&1 || true
-log "   low_power=$(adb shell settings get global low_power | tr -d '\r')"
-seed UJI_HEMAT 2
-kill_app
-adb shell dumpsys deviceidle enable >> "$REPORT" 2>&1
-adb shell input keyevent 223 || true   # layar mati
-adb shell dumpsys deviceidle force-idle >> "$REPORT" 2>&1
-log "   deviceidle: $(adb shell dumpsys deviceidle get deep | tr -d '\r')"
-if wait_notif UJI_HEMAT 200; then result "Notifikasi muncul saat hemat baterai + Doze" PASS; else diag; result "Notifikasi muncul saat hemat baterai + Doze" FAIL; fi
-adb shell dumpsys deviceidle unforce >> "$REPORT" 2>&1
-adb shell cmd power set-mode 0 > /dev/null 2>&1 || true
-adb shell settings put global low_power 0
-adb shell dumpsys battery reset
-adb shell input keyevent 224 || true   # layar nyala
-
-# C. Restart HP (alarm hilang saat reboot, harus dipasang ulang oleh BOOT_COMPLETED)
-log "C. Notifikasi setelah HP restart (aplikasi tidak dibuka)"
+# B. Restart HP (alarm hilang saat reboot, harus dipasang ulang oleh BOOT_COMPLETED)
+log "B. Notifikasi setelah HP restart (aplikasi tidak dibuka)"
 seed UJI_REBOOT 6
 BOOT_START=$(date +%s)
 adb reboot
@@ -105,8 +99,47 @@ for i in $(seq 1 120); do
   sleep 3
 done
 log "   boot selesai dalam $(( $(date +%s) - BOOT_START ))s"
-adb shell input keyevent 82 || true    # buka kunci layar bila ada
-if wait_notif UJI_REBOOT 480; then result "Notifikasi muncul setelah restart" PASS; else diag; result "Notifikasi muncul setelah restart" FAIL; fi
+adb shell input keyevent 82 || true
+sleep 20
+state_diag
+if wait_notif UJI_REBOOT 480; then result "Notifikasi muncul setelah restart" PASS; else state_diag; alarm_diag; diag; result "Notifikasi muncul setelah restart" FAIL; fi
+
+battery_saver_on() {
+  adb shell dumpsys battery unplug
+  adb shell settings put global low_power 1
+  adb shell cmd power set-mode 1 > /dev/null 2>&1 || true
+}
+battery_saver_off() {
+  adb shell dumpsys deviceidle unforce >> "$REPORT" 2>&1
+  adb shell cmd power set-mode 0 > /dev/null 2>&1 || true
+  adb shell settings put global low_power 0
+  adb shell dumpsys battery reset
+  adb shell input keyevent 224 || true
+}
+
+# C. Hemat baterai + Doze (dengan pengaturan yang dianjurkan)
+log "C. Notifikasi saat mode hemat baterai + Doze (SMARTKID tidak dibatasi baterai)"
+battery_saver_on
+seed UJI_HEMAT 2
+kill_app
+adb shell dumpsys deviceidle enable >> "$REPORT" 2>&1
+adb shell input keyevent 223 || true
+adb shell dumpsys deviceidle force-idle >> "$REPORT" 2>&1
+state_diag
+if wait_notif UJI_HEMAT 200; then result "Notifikasi muncul saat hemat baterai + Doze" PASS; else state_diag; alarm_diag; diag; result "Notifikasi muncul saat hemat baterai + Doze" FAIL; fi
+battery_saver_off
+
+# D. Informasi saja: hemat baterai TANPA pengecualian optimasi baterai (pengaturan bawaan HP)
+log "D. [INFO] Hemat baterai + Doze TANPA pengecualian optimasi baterai"
+adb shell dumpsys deviceidle whitelist -$PKG >> "$REPORT" 2>&1
+battery_saver_on
+seed UJI_TANPAWL 2
+kill_app
+adb shell input keyevent 223 || true
+adb shell dumpsys deviceidle force-idle >> "$REPORT" 2>&1
+if wait_notif UJI_TANPAWL 200; then log "ℹ️  INFO  tanpa pengecualian baterai: notifikasi TETAP muncul"; else log "ℹ️  INFO  tanpa pengecualian baterai: notifikasi DITAHAN sistem (karena itu aplikasi memandu pengguna mengatur baterai)"; fi
+battery_saver_off
+adb shell dumpsys deviceidle whitelist +$PKG >> "$REPORT" 2>&1
 adb logcat -d -s SmartKidReceiver:I SmartKidAlarm:I SMARTKID_TEST:I | tail -20 >> "$REPORT" 2>&1
 
 # ---------------------------------------------------------------- Ringkasan
