@@ -36,7 +36,9 @@ import com.smartkid.app.data.repository.PinResult
 import com.smartkid.app.security.PinHasher
 import com.smartkid.app.ui.components.PinPad
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 /** Gerbang PIN. Jika PIN belum dibuat, orang tua diminta membuatnya terlebih dulu. */
 @Composable
@@ -102,8 +104,10 @@ fun ParentGateScreen(onBack: () -> Unit, onUnlocked: () -> Unit) {
                         checking = true
                         scope.launch {
                             container.settingsRepository.setPin(pin)
-                            checking = false
-                            onUnlocked()
+                            withContext(Dispatchers.Main.immediate) {
+                                checking = false
+                                onUnlocked()
+                            }
                         }
                     } else {
                         message = "PIN tidak sama. Ulangi dari awal."
@@ -112,15 +116,18 @@ fun ParentGateScreen(onBack: () -> Unit, onUnlocked: () -> Unit) {
                 } else {
                     checking = true
                     scope.launch {
-                        when (val r = container.settingsRepository.verifyPin(pin)) {
-                            PinResult.Ok -> onUnlocked()
-                            is PinResult.Wrong -> message = "PIN salah. Sisa percobaan: ${r.attemptsLeft}."
-                            is PinResult.Locked -> {
-                                lockedSeconds = (((r.untilMillis - System.currentTimeMillis()) / 1000).toInt()).coerceAtLeast(1)
+                        val r = container.settingsRepository.verifyPin(pin)
+                        withContext(Dispatchers.Main.immediate) {
+                            when (r) {
+                                PinResult.Ok -> onUnlocked()
+                                is PinResult.Wrong -> message = "PIN salah. Sisa percobaan: ${r.attemptsLeft}."
+                                is PinResult.Locked -> {
+                                    lockedSeconds = (((r.untilMillis - System.currentTimeMillis()) / 1000).toInt()).coerceAtLeast(1)
+                                }
                             }
+                            pin = ""
+                            checking = false
                         }
-                        pin = ""
-                        checking = false
                     }
                 }
             },

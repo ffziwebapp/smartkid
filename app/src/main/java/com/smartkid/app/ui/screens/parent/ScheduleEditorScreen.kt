@@ -62,7 +62,9 @@ import com.smartkid.app.domain.model.ScheduleItem
 import com.smartkid.app.ui.components.SectionCard
 import com.smartkid.app.ui.components.color
 import com.smartkid.app.ui.screens.ID_LOCALE
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import java.time.DayOfWeek
 import java.time.Instant
 import java.time.LocalDate
@@ -134,7 +136,7 @@ fun ScheduleEditorScreen(id: Long, onDone: () -> Unit) {
         )
         scope.launch {
             container.scheduleRepository.save(item)
-            onDone()
+            withContext(Dispatchers.Main.immediate) { onDone() }
         }
     }
 
@@ -339,7 +341,7 @@ fun ScheduleEditorScreen(id: Long, onDone: () -> Unit) {
                     confirmDelete = false
                     scope.launch {
                         container.scheduleRepository.delete(id)
-                        onDone()
+                        withContext(Dispatchers.Main.immediate) { onDone() }
                     }
                 }) { Text("Hapus", color = MaterialTheme.colorScheme.error) }
             },
