@@ -1,0 +1,79 @@
+name: Build APK SMARTKID
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-apk
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Unit test + build APK release
+        id: build
+        run: |
+          set -o pipefail
+          chmod +x gradlew
+          ./gradlew --no-daemon --stacktrace testDebugUnitTest assembleRelease 2>&1 | tee build.log
+
+      - name: Simpan log build ke branch ci-logs
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p /tmp/ci-logs
+          cp build.log /tmp/ci-logs/build.log 2>/dev/null || echo "build.log tidak ada" > /tmp/ci-logs/build.log
+          {
+            echo "commit=${GITHUB_SHA}"
+            echo "run=${GITHUB_RUN_NUMBER}"
+            echo "outcome=${{ steps.build.outcome }}"
+          } > /tmp/ci-logs/status.txt
+          grep -nE "^e: |error:|FAILED|What went wrong|Exception|expected:|AssertionError" build.log | head -300 > /tmp/ci-logs/errors.txt || true
+          if [ -d app/build/test-results ]; then cp -r app/build/test-results /tmp/ci-logs/ || true; fi
+          cd /tmp/ci-logs
+          git init -q
+          git checkout -q -b ci-logs
+          git add -A
+          git -c user.name="smartkid-ci" -c user.email="ci@smartkid.local" commit -qm "log build ${GITHUB_RUN_NUMBER} (${GITHUB_SHA})"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" ci-logs
+
+      - name: Siapkan file APK
+        if: success()
+        run: |
+          mkdir -p dist
+          cp app/build/outputs/apk/release/app-release.apk "dist/SMARTKID-v1.0.${GITHUB_RUN_NUMBER}.apk"
+
+      - name: Upload artifact
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: SMARTKID-APK
+          path: dist/*.apk
+
+      - name: Terbitkan GitHub Release
+        if: success()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="v1.0.${GITHUB_RUN_NUMBER}"
+          gh release create "$TAG" dist/*.apk \
+            --title "SMARTKID $TAG" \
+            --notes "APK SMARTKID build otomatis #${GITHUB_RUN_NUMBER}. Unduh file .apk di bawah lalu pasang di HP Android (Android 10 ke atas)." \
+            --latest
