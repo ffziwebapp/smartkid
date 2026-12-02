@@ -24,9 +24,21 @@ Aplikasi Android (Kotlin + Jetpack Compose) untuk membantu anak SMP membangun di
 
 **Tahap 2 (berikutnya):** AI Learning Coach offline (bank soal adaptif), Academic Performance & TKA, English Daily Coach, Focus Timer (Pomodoro), XP & badge, dan Refleksi harian.
 
-## Checklist uji di HP (wajib dilakukan orang tua)
+## Pengujian otomatis
 
-Unit test di GitHub Actions hanya menguji logika (jadwal, alarm, statistik, PIN). Perilaku notifikasi di HP sungguhan **harus diuji langsung**:
+Setiap push menjalankan dua workflow:
+
+1. **Build APK** (`build-apk.yml`): 24 unit test (aturan jadwal, waktu alarm, statistik/streak, template, laporan, hash PIN), lalu APK release.
+2. **Uji di emulator Android** (`emulator-test.yml`) di **Android 10 (API 29)** dan **Android 14 (API 34)**:
+   - `UiSmokeTest`: onboarding → Home → Jadwal → Belajar → AI Coach → Profil → Pengaturan pengingat → Parent Mode (buat PIN) → Ringkasan/Jadwal/Laporan/Lainnya → tambah jadwal (dicek tersimpan di database).
+   - `NotificationFlowTest`: notifikasi jadwal muncul tepat waktu (≤90 detik), memiliki tombol Selesai/Tunda/Lewati, status tersimpan setelah tombol ditekan, alarm tunda terpasang, dan pengingat ulang dibatalkan.
+   - Uji sistem (`scripts/emulator-tests.sh`): notifikasi muncul saat **aplikasi ditutup**, setelah **HP restart** tanpa membuka aplikasi, dan saat **hemat baterai + Doze**.
+
+Hasil terakhir: **semua lulus di Android 10 dan 14** (log tersimpan di branch `ci-emulator-api29` dan `ci-emulator-api34`).
+
+Emulator tetap tidak bisa meniru pembatasan baterai khusus merek HP (Xiaomi/OPPO/vivo, dll.), jadi checklist di bawah tetap perlu dijalankan di HP anak.
+
+## Checklist uji di HP (wajib dilakukan orang tua)
 
 | # | Uji | Cara | Hasil yang diharapkan |
 |---|---|---|---|
