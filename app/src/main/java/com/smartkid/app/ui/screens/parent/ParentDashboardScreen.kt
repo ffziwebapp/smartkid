@@ -411,11 +411,6 @@ private fun ReportTab(r: ReportState) {
             }
         }
         item {
-            SectionCard {
-                Text(text.replace("*", ""), style = MaterialTheme.typography.bodyMedium, fontFamily = FontFamily.Default)
-            }
-        }
-        item {
             Button(
                 onClick = {
                     val send = Intent(Intent.ACTION_SEND).apply {
@@ -429,6 +424,11 @@ private fun ReportTab(r: ReportState) {
             ) {
                 Icon(Icons.Filled.Share, null)
                 Text("  Bagikan laporan (WhatsApp, dll.)")
+            }
+        }
+        item {
+            SectionCard {
+                Text(text.replace("*", ""), style = MaterialTheme.typography.bodyMedium, fontFamily = FontFamily.Default)
             }
         }
         item {
