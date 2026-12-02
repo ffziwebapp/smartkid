@@ -1,0 +1,22 @@
+12-02 07:00:32.689  4839  4899 I TestRunner: started: permissionsAndExactAlarmAvailable(com.smartkid.app.NotificationFlowTest)
+12-02 07:00:32.696  2498  4663 I Vision  : Checking for download completion for 60985 -- ocr
+12-02 07:00:32.699  2498  4258 E MS_DownloadManager: Unsupported Matchstick Download Type:
+12-02 07:00:32.699  2498  4258 E MS_DownloadManager: Failed to get download uri for unsupported Matchstick download type:
+12-02 07:00:32.703  3129  3393 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/params_expdate_c45e5b7.dat via provider delete
+12-02 07:00:32.716  2050  4443 I NetRec  : [232] alod.a: onConfigChanged()
+12-02 07:00:32.717  3046  3046 I BgTaskExecutorImpl: Starting NONEXCLUSIVE background task UPDATE_GSERVICES_CONFIG.
+12-02 07:00:32.718  2050  4447 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-02 07:00:32.719  3046  3387 I GservicesUpdateTask: Updating Gservices keys
+12-02 07:00:32.719  2050  4447 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-02 07:00:32.719  2050  4447 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-02 07:00:32.724  4546  4567 I s.messaging:rc: Waiting for a blocking GC ProfileSaver
+12-02 07:00:32.725  2498  2509 I gle.android.gm: Background young concurrent copying GC freed 60535(3589KB) AllocSpace objects, 15(656KB) LOS objects, 30% free, 10085KB/14MB, paused 24us total 109.238ms
+12-02 07:00:32.742  2050  4068 I Herrevad: [170] absm.a: updateListenState
+12-02 07:00:32.750  2498  4258 I GmsModuleFndr: Beginning GMS chimera module scan
+12-02 07:00:32.751  2498  4258 I ModuleSetMgr: Computing pending module set with APKs: [[AdsFdrDynamite.integ:21460000000], [Cronetdynamite:202414040800], [Dynamiteloader:202414040800], [Dynamitemodulesa:202414040000], [Dynamitemodulesc:202414040000], [Googlecertificates:202414040000], [Mapsdynamite:202414040000], [Measurementdynamite:202414040000]]
+12-02 07:00:32.753  2498  4258 I ModuleSetMgr: Pending container module APKs: []
+12-02 07:00:32.753  2498  4258 I ModuleSetMgr: Pending non-container module APKs: []
+12-02 07:00:32.761  4546  4567 I s.messaging:rc: WaitForGcToComplete blocked ProfileSaver on ClassLinker for 36.752ms
+12-02 07:00:32.769  2050  4447 I NetRec  : [236] ClearDatabaseService.onHandleIntent: Clearing score cache
+12-02 07:00:32.770  2050  4443 I NetRec  : [232] alod.a: Cancelling all NetRec GCM tasks
+12-02 07:00:32.778  4839  4899 I TestRunner: finished: permissionsAndExactAlarmAvailable(com.smartkid.app.NotificationFlowTest)

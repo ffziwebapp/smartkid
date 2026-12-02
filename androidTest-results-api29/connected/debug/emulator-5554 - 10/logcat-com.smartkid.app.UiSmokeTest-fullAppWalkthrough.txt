@@ -1,0 +1,393 @@
+12-02 07:02:01.052  4839  4899 I TestRunner: started: fullAppWalkthrough(com.smartkid.app.UiSmokeTest)
+12-02 07:02:01.065  4839  4899 W FileTestStorage: Output properties is not supported.
+12-02 07:02:01.066  4839  4899 W rtkid.app.debu: Accessing hidden method Landroid/os/Trace;->setAppTracingAllowed(Z)V (greylist, reflection, allowed)
+12-02 07:02:01.066  4839  4899 I Tracing : Tracer added: class androidx.test.platform.tracing.AndroidXTracer
+12-02 07:02:01.072  4839  4839 D EventInjectionStrategy: Creating injection strategy with input manager.
+12-02 07:02:01.072  4839  4839 W rtkid.app.debu: Accessing hidden method Landroid/hardware/input/InputManager;->getInstance()Landroid/hardware/input/InputManager; (greylist, reflection, allowed)
+12-02 07:02:01.072  4839  4839 W rtkid.app.debu: Accessing hidden method Landroid/hardware/input/InputManager;->injectInputEvent(Landroid/view/InputEvent;I)Z (greylist, reflection, allowed)
+12-02 07:02:01.072  4839  4839 W rtkid.app.debu: Accessing hidden field Landroid/hardware/input/InputManager;->INJECT_INPUT_EVENT_MODE_WAIT_FOR_FINISH:I (greylist, reflection, allowed)
+12-02 07:02:01.074  4839  4839 W rtkid.app.debu: Accessing hidden method Landroid/os/MessageQueue;->next()Landroid/os/Message; (greylist, reflection, allowed)
+12-02 07:02:01.074  4839  4839 W rtkid.app.debu: Accessing hidden field Landroid/os/MessageQueue;->mMessages:Landroid/os/Message; (greylist, reflection, allowed)
+12-02 07:02:01.074  4839  4839 W rtkid.app.debu: Accessing hidden method Landroid/os/Message;->recycleUnchecked()V (greylist, reflection, allowed)
+12-02 07:02:01.075  4839  4899 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@e8c2c67]
+12-02 07:02:01.083  4839  4899 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-02 07:02:01.159  1906  5145 W InputReader: Device has associated, but no associated display id.
+12-02 07:02:01.161  1906  5145 I chatty  : uid=1000(system) Binder:1906_1A identical 28 lines
+12-02 07:02:01.161  1906  5145 W InputReader: Device has associated, but no associated display id.
+12-02 07:02:01.196  4839  4839 W ActivityThread: handleWindowVisibility: no activity for token android.os.BinderProxy@f0630b2
+12-02 07:02:01.197  1906  5145 W InputReader: Device has associated, but no associated display id.
+12-02 07:02:01.197  1906  5145 I chatty  : uid=1000(system) Binder:1906_1A identical 8 lines
+12-02 07:02:01.197  1906  5145 W InputReader: Device has associated, but no associated display id.
+12-02 07:02:01.199  1906  1927 E system_server: Invalid ID 0x00000000.
+12-02 07:02:01.257  4839  4839 D LifecycleMonitor: Lifecycle status change: com.smartkid.app.MainActivity@b59947b in: PRE_ON_CREATE
+12-02 07:02:01.257  4839  4839 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-02 07:02:01.329  1695  1810 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-02 07:02:01.335  1718  2302 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-02 07:02:01.335  1718  2302 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-02 07:02:01.336  4839  6695 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-02 07:02:01.336  4839  6695 W libc    : Unable to set property "qemu.gles" to "1": connection failed; errno=13 (Permission denied)
+12-02 07:02:01.338  4839  6695 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-02 07:02:01.339  4839  6695 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-02 07:02:01.339  4839  6695 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-02 07:02:01.381  4839  4839 D LifecycleMonitor: Lifecycle status change: com.smartkid.app.MainActivity@b59947b in: CREATED
+12-02 07:02:01.381  4839  4839 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.smartkid.app.MainActivity@b59947b
+12-02 07:02:01.381  3046  3262 I MicroDetector: Keeping mic open: false
+12-02 07:02:01.382  4839  4839 D LifecycleMonitor: Lifecycle status change: com.smartkid.app.MainActivity@b59947b in: STARTED
+12-02 07:02:01.382  4839  4839 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.smartkid.app.MainActivity@b59947b
+12-02 07:02:01.382  3046  3665 I MicroRecognitionRunner: Stopping hotword detection.
+12-02 07:02:01.382  4839  4839 D LifecycleMonitor: Lifecycle status change: com.smartkid.app.MainActivity@b59947b in: RESUMED
+12-02 07:02:01.382  4839  4839 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.smartkid.app.MainActivity@b59947b
+12-02 07:02:01.383  3046  3264 I DeviceStateChecker: DeviceStateChecker cancelled
+12-02 07:02:01.383  3046  3557 I AudioController: internalShutdown
+12-02 07:02:01.321  4839  4839 W RenderThread: type=1400 audit(0.0:52): avc: denied { write } for name="property_service" dev="tmpfs" ino=264 scontext=u:r:untrusted_app:s0:c146,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.smartkid.app.debug
+12-02 07:02:01.467  1906  1927 W InputReader: Device has associated, but no associated display id.
+12-02 07:02:01.467  1906  1927 I chatty  : uid=1000(system) android.anim identical 8 lines
+12-02 07:02:01.467  1906  1927 W InputReader: Device has associated, but no associated display id.
+12-02 07:02:01.527  2586  3158 D EGL_emulation: eglMakeCurrent: 0x7c600f070a80: ver 3 0 (tinfo 0x7c600f018fc0)
+12-02 07:02:01.568  3046  3382 D EGL_emulation: eglMakeCurrent: 0xdbe1c460: ver 3 0 (tinfo 0xdbe0fd50)
+12-02 07:02:01.576  3046  3557 I MicrophoneInputStream: mic_close  SR : 16000 CC : 16 SO : 1999
+12-02 07:02:01.576  3046  3557 E AudioSource: Stop listening is called on already closed AudioSource
+12-02 07:02:01.589  3046  3390 I MicroRecognitionRunner: Detection finished
+12-02 07:02:01.635  4839  6692 D HostConnection: HostConnection::get() New Host Connection established 0x7c600f072100, tid 6692
+12-02 07:02:01.666  4839  6692 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-02 07:02:01.696  4839  6692 D EGL_emulation: eglCreateContext: 0x7c600f072560: maj 3 min 0 rcv 3
+12-02 07:02:01.697  4839  6692 D EGL_emulation: eglMakeCurrent: 0x7c600f072560: ver 3 0 (tinfo 0x7c5fbec5aba0)
+12-02 07:02:01.717  1695  1810 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-02 07:02:01.719  1567  1567 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-02 07:02:01.719  4839  6692 W Gralloc3: mapper 3.x is not supported
+12-02 07:02:01.721  4839  6692 D HostConnection: createUnique: call
+12-02 07:02:01.721  4839  6692 D HostConnection: HostConnection::get() New Host Connection established 0x7c600f0726a0, tid 6692
+12-02 07:02:01.723  4839  6692 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-02 07:02:01.723  4839  6692 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-02 07:02:01.723  4839  6692 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ffff8000 size 0x2000
+12-02 07:02:01.724  1695  1810 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-02 07:02:01.725  1695  1810 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-02 07:02:01.730  4839  6692 D EGL_emulation: eglMakeCurrent: 0x7c600f072560: ver 3 0 (tinfo 0x7c5fbec5aba0)
+12-02 07:02:01.880  1906  1931 I ActivityTaskManager: Displayed com.smartkid.app.debug/com.smartkid.app.MainActivity: +782ms
+12-02 07:02:02.043  2070  2299 D EGL_emulation: eglMakeCurrent: 0x7c5fc2da85a0: ver 3 0 (tinfo 0x7c600ec9e9e0)
+12-02 07:02:02.085  4839  4839 W rtkid.app.debu: Class androidx.compose.runtime.snapshots.SnapshotStateList failed lock verification and will run slower.
+12-02 07:02:02.085  4839  4839 W rtkid.app.debu: Common causes for lock verification issues are non-optimized dex code
+12-02 07:02:02.085  4839  4839 W rtkid.app.debu: and incorrect proguard optimizations.
+12-02 07:02:02.102  1662  1662 I Zygote  : Process 5434 exited due to signal 9 (Killed)
+12-02 07:02:02.129  3046  3400 I PBSessionCacheImpl: Deleted sessionId[86681424773] from persistence.
+12-02 07:02:02.135  1906  1934 I libprocessgroup: Successfully killed process cgroup uid 10144 pid 5434 in 80ms
+12-02 07:02:02.169  3046  3262 W SearchServiceCore: Abort, client detached.
+12-02 07:02:02.191  4839  4839 W rtkid.app.debu: Accessing hidden method Landroid/view/View;->getViewRootImpl()Landroid/view/ViewRootImpl; (greylist, reflection, allowed)
+12-02 07:02:02.191  4839  4839 W rtkid.app.debu: Accessing hidden field Landroid/view/View$AttachInfo;->mVisibleInsets:Landroid/graphics/Rect; (greylist, reflection, allowed)
+12-02 07:02:02.191  4839  4839 W rtkid.app.debu: Accessing hidden field Landroid/view/ViewRootImpl;->mAttachInfo:Landroid/view/View$AttachInfo; (greylist, reflection, allowed)
+12-02 07:02:02.289  2070  2070 W HeadsUpManagerPhone: onHeadsUpPinnedModeChanged
+12-02 07:02:02.344  2070  2299 D EGL_emulation: eglMakeCurrent: 0x7c5fc2da85a0: ver 3 0 (tinfo 0x7c600ec9e9e0)
+12-02 07:02:02.525  2070  2070 D StatusBar: disable<e i a s b h r c s > disable2<q i n >
+12-02 07:02:02.654  2070  2299 D EGL_emulation: eglMakeCurrent: 0x7c5fc2da85a0: ver 3 0 (tinfo 0x7c600ec9e9e0)
+12-02 07:02:02.662  1695  1810 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 274432
+12-02 07:02:02.668  2070  2299 D EGL_emulation: eglMakeCurrent: 0x7c5fc2da85a0: ver 3 0 (tinfo 0x7c600ec9e9e0)
+12-02 07:02:02.688  1695  1810 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 274432
+12-02 07:02:02.723  1695  1810 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 274432
+12-02 07:02:02.878  2468  2468 I KeyboardViewUtil: systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+12-02 07:02:02.880  2468  2468 I LatinIme: initialize() : Language = en-US
+12-02 07:02:02.882  2468  2468 I Delight5Facilitator: initializeForIme() : Locale = [en_US]
+12-02 07:02:02.882  2468  2468 I Delight5Facilitator: resetDecoder() : Locale = [en_US]
+12-02 07:02:02.891  2468  2468 I EmptyLayoutProvider: getFakeKeyboardLayout() : Computing new layout
+12-02 07:02:02.912  2468  2468 I AndroidIME: LatinIme.onActivate() : EditorInfo = Package = com.smartkid.app.debug : Type = Text : Learning = Disable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable
+12-02 07:02:02.914  2468  6702 I MainLoader: Running LM loader for [en_US]
+12-02 07:02:02.915  2468  6702 I SuperDelight: SuperDelightLanguageModelProvider#fetchLanguageModel(): 1 locales
+12-02 07:02:02.915  2468  6702 I SuperDelight: syncBundledLanguageModels(): clearing bundled_delight selection
+12-02 07:02:02.923  2468  3402 I SuperDelight: initializeBundledDelightSuperpacks()
+12-02 07:02:02.923  2468  3209 I SP      : Registering bundled_delight.20190203, url: null, constraints: *:*, flags: *, requested: 20190203, current: -1
+12-02 07:02:02.952  2468  3240 I SuperDelight: FetchManifestFromResourceTask#execute(): packManifest bundled_delight-20190203
+12-02 07:02:02.958  2468  2468 I KeyboardViewHelper: Get view with height ratio:1.000000; experiment height ratio:1.000000.
+12-02 07:02:02.961  1695  1810 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 12288
+12-02 07:02:02.988  4839  6697 W rtkid.app.debu: Accessing hidden method Lsun/misc/Unsafe;->getObject(Ljava/lang/Object;J)Ljava/lang/Object; (greylist, linking, allowed)
+12-02 07:02:02.988  4839  6697 W rtkid.app.debu: Accessing hidden method Lsun/misc/Unsafe;->putObject(Ljava/lang/Object;JLjava/lang/Object;)V (greylist, linking, allowed)
+12-02 07:02:02.988  4839  6697 W rtkid.app.debu: Accessing hidden method Lsun/misc/Unsafe;->putInt(Ljava/lang/Object;JI)V (greylist, linking, allowed)
+12-02 07:02:02.988  4839  6697 W rtkid.app.debu: Accessing hidden method Lsun/misc/Unsafe;->getInt(Ljava/lang/Object;J)I (greylist, linking, allowed)
+12-02 07:02:02.988  4839  6697 W rtkid.app.debu: Accessing hidden method Lsun/misc/Unsafe;->putObject(Ljava/lang/Object;JLjava/lang/Object;)V (greylist, linking, allowed)
+12-02 07:02:02.993  4839  6697 W rtkid.app.debu: Accessing hidden method Lsun/misc/Unsafe;->getObject(Ljava/lang/Object;J)Ljava/lang/Object; (greylist, linking, allowed)
+12-02 07:02:02.993  4839  6697 W rtkid.app.debu: Accessing hidden method Lsun/misc/Unsafe;->putObject(Ljava/lang/Object;JLjava/lang/Object;)V (greylist, linking, allowed)
+12-02 07:02:02.993  4839  6697 W rtkid.app.debu: Accessing hidden method Lsun/misc/Unsafe;->putInt(Ljava/lang/Object;JI)V (greylist, linking, allowed)
+12-02 07:02:02.994  4839  6697 W rtkid.app.debu: Accessing hidden method Lsun/misc/Unsafe;->putInt(Ljava/lang/Object;JI)V (greylist, linking, allowed)
+12-02 07:02:03.009  2468  2468 I Conv2QueryExtension: Current locale: en_US, config allows these locales: de,en,fr,it,es,pt
+12-02 07:02:03.010  2468  2468 I Conv2QueryExtension: Conv2Query not enabled due to current app [com.smartkid.app.debug] not in whitelist
+12-02 07:02:03.010  2468  2468 I Conv2QueryExtension: onActivate() : Disabled by unsupported host app
+12-02 07:02:03.020  2468  2489 I putmethod.lati: Waiting for a blocking GC ProfileSaver
+12-02 07:02:03.065  2070  2731 D HostConnection: HostConnection::get() New Host Connection established 0x7c600f063860, tid 2731
+12-02 07:02:03.067  2070  2731 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-02 07:02:03.069  2070  2731 D EGL_emulation: eglCreateContext: 0x7c600f063900: maj 3 min 0 rcv 3
+12-02 07:02:03.070  2070  2731 D EGL_emulation: eglMakeCurrent: 0x7c600f063900: ver 3 0 (tinfo 0x7c600ece3320)
+12-02 07:02:03.078  2468  2468 I FeaturePermissions: disableFeaturesWithDeniedPermissions() : Disable import_user_contacts
+12-02 07:02:03.078  2468  2521 I KeyboardGroupDefParser: parseKeyboardGroupDef() 2131296529 -> extension_emoticon_keyboards : WaitTime = 1 ms : RunTime = 69 ms
+12-02 07:02:03.079  2468  2468 I FeaturePermissions: onSharedPreferenceChanged() : Disable FeatureInfo : Description = 2131954182 : Permissions=[android.permission.READ_CONTACTS] : Listeners=[cpb@5ac93e0, cfc@2aa4dc3]
+12-02 07:02:03.081  2468  6705 W TaskSpec: Initial retry millis (30000) must be at least 30 seconds, set as 30 seconds.
+12-02 07:02:03.085  2468  6705 I FirebaseJobDispatcher: Cancel task: DlamTrainingTask. Success.
+12-02 07:02:03.088  2070  2299 D EGL_emulation: eglMakeCurrent: 0x7c5fc2da85a0: ver 3 0 (tinfo 0x7c600ec9e9e0)
+12-02 07:02:03.151  1718  1784 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-02 07:02:03.151  1718  1784 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-02 07:02:03.181  1662  1662 I Zygote  : Process 5889 exited due to signal 9 (Killed)
+12-02 07:02:03.202  1906  1934 I libprocessgroup: Successfully killed process cgroup uid 10129 pid 5889 in 335ms
+12-02 07:02:03.252  2468  2474 I putmethod.lati: Compiler allocated 4178KB to compile boolean com.google.android.apps.inputmethod.libs.latin5.LatinIme.a(ikr)
+12-02 07:02:03.262  4839  4839 W IInputConnectionWrapper: getTextBeforeCursor on inactive InputConnection
+12-02 07:02:03.263  4839  4839 W IInputConnectionWrapper: getSelectedText on inactive InputConnection
+12-02 07:02:03.264  4839  4839 W IInputConnectionWrapper: getTextAfterCursor on inactive InputConnection
+12-02 07:02:03.284  4839  4839 W IInputConnectionWrapper: getCursorCapsMode on inactive InputConnection
+12-02 07:02:03.309  2468  3209 I SP      : Successfully got manifest for bundled_delight-manifest: manifests:bundled_delight-20190203
+12-02 07:02:03.332  4839  4839 W IInputConnectionWrapper: beginBatchEdit on inactive InputConnection
+12-02 07:02:03.333  4839  4839 W IInputConnectionWrapper: getTextBeforeCursor on inactive InputConnection
+12-02 07:02:03.338  4839  4839 W IInputConnectionWrapper: endBatchEdit on inactive InputConnection
+12-02 07:02:03.339  2468  2468 I PhenotypeExpConfig: refreshConfiguration() : Force = false : UpdateAvailable = true : Age = 1 minutes : MaxAge = 720 minutes
+12-02 07:02:03.340  2468  2468 I AndroidIME: LatinIme.onDeactivate()
+12-02 07:02:03.390  4839  4912 I SmartKidAlarm: rescheduleAll: 29 jadwal
+12-02 07:02:03.391  4839  4906 W rtkid.app.debu: Accessing hidden method Lsun/misc/Unsafe;->getObject(Ljava/lang/Object;J)Ljava/lang/Object; (greylist, linking, allowed)
+12-02 07:02:03.391  4839  4906 W rtkid.app.debu: Accessing hidden method Lsun/misc/Unsafe;->putObject(Ljava/lang/Object;JLjava/lang/Object;)V (greylist, linking, allowed)
+12-02 07:02:03.391  4839  4906 W rtkid.app.debu: Accessing hidden method Lsun/misc/Unsafe;->putInt(Ljava/lang/Object;JI)V (greylist, linking, allowed)
+12-02 07:02:03.391  4839  4906 W rtkid.app.debu: Accessing hidden method Lsun/misc/Unsafe;->getInt(Ljava/lang/Object;J)I (greylist, linking, allowed)
+12-02 07:02:03.391  4839  4906 W rtkid.app.debu: Accessing hidden method Lsun/misc/Unsafe;->putObject(Ljava/lang/Object;JLjava/lang/Object;)V (greylist, linking, allowed)
+12-02 07:02:03.393  4839  4906 W rtkid.app.debu: Accessing hidden method Lsun/misc/Unsafe;->putObject(Ljava/lang/Object;JLjava/lang/Object;)V (greylist, linking, allowed)
+12-02 07:02:03.393  4839  4906 W rtkid.app.debu: Accessing hidden method Lsun/misc/Unsafe;->putInt(Ljava/lang/Object;JI)V (greylist, linking, allowed)
+12-02 07:02:03.393  4839  4906 W rtkid.app.debu: Accessing hidden method Lsun/misc/Unsafe;->putInt(Ljava/lang/Object;JI)V (greylist, linking, allowed)
+12-02 07:02:03.405  2468  2489 I putmethod.lati: WaitForGcToComplete blocked ProfileSaver on ProfileSaver for 384.611ms
+12-02 07:02:03.441  2468  3209 I SuperDelight: SuperDelightBundledMetadataParser#parse(): manifest parsed with 1 packs
+12-02 07:02:03.444  2468  3402 I SuperDelight: SuperDelightManager#syncBundledLanguageModels(): Syncing for version 20190203
+12-02 07:02:03.446  2468  3209 I SuperDelight: BundledSlicing#getSlices() : Locale = [en_US]
+12-02 07:02:03.446  2468  3209 I SuperDelight: BundledSlicing#getSlices(): result {slices=[bundled_delight:main_en_us_20180802_2], last batch=true, sync metadata=false}
+12-02 07:02:03.447  2468  3209 I SP      : Syncing bundled_delight (20190203) with slices: [main_en_us_20180802_2], metadata: false
+12-02 07:02:03.476  2468  3240 I SuperDelight: ResourceFetchCancellableTask#fetch(): packManifest main_en_us_20180802_2
+12-02 07:02:03.556  2050  2061 I .gms.persisten: Background concurrent copying GC freed 174554(6881KB) AllocSpace objects, 10(568KB) LOS objects, 43% free, 8038KB/13MB, paused 11us total 104.595ms
+12-02 07:02:03.561  2468  3240 I SuperDelight: UnpackCancellableTask#execute(): fst-decompress /data/user/0/com.google.android.inputmethod.latin/files/superpacks/bundled_delight/main_en_us_20180802_2.staged
+12-02 07:02:03.777  2468  3105 W putmethod.lati: Long monitor contention with owner MetricsManager (3054) at boolean android.os.MessageQueue.enqueueMessage(android.os.Message, long)(MessageQueue.java:556) waiters=0 in android.os.Message android.os.MessageQueue.next() for 106ms
+12-02 07:02:03.938  4839  4860 I rtkid.app.debu: Background young concurrent copying GC freed 54771(2708KB) AllocSpace objects, 1(24KB) LOS objects, 18% free, 7404KB/9042KB, paused 1.419ms total 256.579ms
+12-02 07:02:04.581  2468  3209 I SP      : Sync for bundled_delight succeeded in 1137 ms: {added: [main_en_us_20180802_2], metadata: false
+12-02 07:02:04.601  1661  1661 I Zygote  : Process 5991 exited due to signal 9 (Killed)
+12-02 07:02:04.618  2468  6702 I SuperDelight: initializeDelightSuperpacks()
+12-02 07:02:04.618  2468  6702 I SuperDelight: getDelightMetadataUriAndVersion(): Phenotype : 20190203 : https://www.gstatic.com/android/keyboard/dictionarypack/Wheelharp-normal/metadata.json
+12-02 07:02:04.618  2468  6702 I Delight5Facilitator: Running blacklist loader
+12-02 07:02:04.619  2468  3240 I SuperDelight: SuperDelightManager#registerAndUpgradeSuperpacks(delight): current 20190203, required 20190203
+12-02 07:02:04.619  2468  3743 I Delight5Decoder: loadLanguageModel() : MAIN, version [20180802]
+12-02 07:02:04.619  2468  3240 I SuperDelight: SuperDelightManager#syncDownloadableLanguageModels(delight): [OnDevice] Syncing for version 20190203
+12-02 07:02:04.620  1906  1934 I libprocessgroup: Successfully killed process cgroup uid 10145 pid 5991 in 79ms
+12-02 07:02:04.623  2468  6702 I Delight5Facilitator: Running contacts language model loader
+12-02 07:02:04.623  2468  6702 I Delight5Facilitator: Running personal language model loader
+12-02 07:02:04.623  2468  6702 I Delight5Facilitator: Running user history language model loader
+12-02 07:02:04.623  2468  3209 I SuperDelight: DownloadSlicing#getSlices() : Locale = [en_US]
+12-02 07:02:04.624  2468  6702 I EmojiSuperpacksManager: triggerSync() : isBundled = false
+12-02 07:02:04.624  2468  6702 I EmojiSuperpacksManager: triggerSync() : isBundled = true
+12-02 07:02:04.624  2468  6702 I EmojiShortcutsLoader: Emoji shortcut file does not exist.
+12-02 07:02:04.624  2468  6702 I EmojiShortcutsLoader: 0 emoji shortcut maps loaded.
+12-02 07:02:04.624  2468  6702 I EmojiShortcutsLoader: Finished loading emoji shortcuts
+12-02 07:02:04.624  2468  6702 I Delight5Facilitator: Running email language model loader
+12-02 07:02:04.625  2468  6702 I Delight5Facilitator: Running contacts language model loader
+12-02 07:02:04.625  2468  3743 I native  : language-utils-delegator.cc:75 Adding en to delegate.
+12-02 07:02:04.625  2468  3743 I native  : language-utils-delegator.cc:79 language en not found, so added it.
+12-02 07:02:04.640  2468  3209 I SuperDelight: DownloadSlicing#getSlices(): result {slices=[delight:main_en_us_20180802_1], last batch=true, sync metadata=false}
+12-02 07:02:04.641  2468  3209 I SP      : Syncing delight (20190203) with slices: [main_en_us_20180802_1], metadata: false
+12-02 07:02:04.676  2468  3209 I SP      : Registering emoji.3, url: https://www.gstatic.com/android/keyboard/modelpack/emoji/20180213165651/superpacks_manifest.zip, constraints: m:*, flags: fg, requested: 3, current: -1
+12-02 07:02:04.678  2468  3209 I SP      : Registering bundled_emoji.3, url: null, constraints: m:*, flags: *, requested: 3, current: -1
+12-02 07:02:04.714  2468  3209 I SP      : Scheduling job with delay of 0s for {m:b, fg}, 1 candidates
+12-02 07:02:04.726  2468  2468 I SP      : ====> Starting job {m:b, fg}
+12-02 07:02:04.734  2468  3209 I SP      : Scheduling: download registered, 0 started, 0 paused, 1 scheduled, 1 pending: manifests:emoji-3 * {m:b, fg}
+12-02 07:02:04.753  2468  2545 I FetchBundledTask: Successfully copied file from /data/user/0/com.google.android.inputmethod.latin/files/emoji_superpacks_manifest_bundled.zip to /data/user/0/com.google.android.inputmethod.latin/files/superpacks/manifests/bundled_emoji-3.zip.fetched.
+12-02 07:02:04.764  2468  3209 I SP      : Scheduling: job start ({m:b, fg}), 1 started, 0 paused, 0 scheduled, 1 pending: manifests:emoji-3 @ * {m:b, fg}
+12-02 07:02:04.776  2468  3743 I native  : fst-model.cc:382 Created LM accumulator /data/user/0/com.google.android.inputmethod.latin/files/personal/en_us.20180802.lm.acc
+12-02 07:02:04.791  2468  3209 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/emoji/20180213165651/superpacks_manifest.zip to emoji-3.zip.fetched (constraints: m:b)
+12-02 07:02:04.791  2468  3209 I SuperDelight: SuperDelightMergingStrategy#merge(): selected[[main_en_us_20180802_1]] synced[[main_en_us_20180802_1]]
+12-02 07:02:04.791  2468  3209 I SP      : Sync for delight succeeded in 172 ms: no changes
+12-02 07:02:04.794  2468  3743 I native  : proto-store.cc:45 File not found: '/data/user/0/com.google.android.inputmethod.latin/files/personal/adapt_state.en.dat'.
+12-02 07:02:04.794  2468  3743 I native  : (This might be OK for example when a language is being loaded for the first time.)
+12-02 07:02:04.794  2468  3743 I Delight5Decoder: Loaded main LM /data/user/0/com.google.android.inputmethod.latin/files/superpacks/delight/main_en_us_20180802_1
+12-02 07:02:04.794  2468  3743 I Delight5Decoder: loadLanguageModel() : BLACKLIST, version [n/a]
+12-02 07:02:04.795  2468  3743 I native  : blacklist-assembly.cc:115 LoadBlacklist en
+12-02 07:02:04.795  2468  3743 I native  : blacklist.cc:217 No blacklist file for a language. (This is OK if the language is loaded for the first time.) /data/user/0/com.google.android.inputmethod.latin/files/personal/blacklist.en_us.list
+12-02 07:02:04.795  2468  3743 E native  : android-decoder-jni.cc:411 Failed to load dynamic LM from /data/user/0/com.google.android.inputmethod.latin/files/personal/blacklist.en_us.list
+12-02 07:02:04.795  2468  3743 W Delight5Decoder: Failed to load dynamic LM /data/user/0/com.google.android.inputmethod.latin/files/personal/blacklist.en_us.list
+12-02 07:02:04.795  2468  3743 I Delight5Decoder: loadLanguageModel() : PERSONAL_DICTIONARY, version [n/a]
+12-02 07:02:04.798  2468  3743 I Delight5Decoder: Loaded dynamic LM /data/user/0/com.google.android.inputmethod.latin/files/personal/Personal.en_US.dict
+12-02 07:02:04.798  2468  3743 I Delight5Decoder: loadLanguageModel() : USER_HISTORY, version [n/a]
+12-02 07:02:04.798  2468  3743 I Delight5Decoder: Loaded dynamic LM /data/user/0/com.google.android.inputmethod.latin/files/personal/userhistory/UserHistory.en_US.dict
+12-02 07:02:04.889  2468  3209 I SP      : Successfully got manifest for bundled_emoji-manifest: manifests:bundled_emoji-3
+12-02 07:02:04.893  2468  3209 I SP      : <==== Finishing job {m:b, fg}, 167 ms. elapsed since start
+12-02 07:02:04.898  2070  2299 D EGL_emulation: eglMakeCurrent: 0x7c5fc2da85a0: ver 3 0 (tinfo 0x7c600ec9e9e0)
+12-02 07:02:04.903  2468  3209 I SP      : Download stopped: manifests:emoji-3, succeeded foreground, size: 4070
+12-02 07:02:04.996  2468  3209 I EmojiSlicingStrategy: matchEnabledLocalesWithPackLocales() : User enabled 1 locales; returning 1 slices
+12-02 07:02:04.996  2468  3209 I SP      : Syncing bundled_emoji (3) with slices: [{442dd7424a2b73ebe817b5223ec48db9, m:*}], metadata: false
+12-02 07:02:05.012  2498  6717 I Vision  : Requesting optional module download of ocr.
+12-02 07:02:05.024  2498  6718 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: vision.ocr:-1
+12-02 07:02:05.034  2498  6717 I Vision  : Checking for download completion for 153324 -- ocr
+12-02 07:02:05.074  2468  3101 I FetchBundledTask: Successfully copied file from /data/user/0/com.google.android.inputmethod.latin/files/emoji_search_en_us.zip to /data/user/0/com.google.android.inputmethod.latin/files/superpacks/bundled_emoji/442dd7424a2b73ebe817b5223ec48db9.zip.fetched.
+12-02 07:02:05.091  1906  1931 E memtrack: Couldn't load memtrack module
+12-02 07:02:05.091  1906  1931 W android.os.Debug: failed to get memory consumption info: -1
+12-02 07:02:05.145  2468  3209 I SP      : Successfully got manifest for emoji-manifest: manifests:emoji-3
+12-02 07:02:05.164  2468  3209 I EmojiSlicingStrategy: matchEnabledLocalesWithPackLocales() : User enabled 1 locales; returning 1 slices
+12-02 07:02:05.164  2468  3209 I SP      : Syncing emoji (3) with slices: [{442dd7424a2b73ebe817b5223ec48db9, m:*}], metadata: false
+12-02 07:02:05.177  2050  3289 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-02 07:02:05.177  2050  3289 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-02 07:02:05.177  2050  3289 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-02 07:02:05.253  2468  3209 I SP      : Scheduling job with delay of 0s for {m:b, bg}, 1 candidates
+12-02 07:02:05.278  2468  3209 I SP      : Scheduling: download registered, 0 started, 0 paused, 1 scheduled, 1 pending: emoji:442dd7424a2b73ebe817b5223ec48db9 * {m:b, bg}
+12-02 07:02:05.329  2468  2468 I SP      : ====> Starting job {m:b, bg}
+12-02 07:02:05.342  2468  3209 I SP      : Scheduling: job start ({m:b, bg}), 1 started, 0 paused, 0 scheduled, 1 pending: emoji:442dd7424a2b73ebe817b5223ec48db9 @ * {m:b, bg}
+12-02 07:02:05.342  2468  3209 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/emoji/20180213165651/en.zip to 442dd7424a2b73ebe817b5223ec48db9.zip.fetched (constraints: m:b)
+12-02 07:02:05.407  4839  4860 I rtkid.app.debu: Background young concurrent copying GC freed 110961(4120KB) AllocSpace objects, 0(0B) LOS objects, 30% free, 9040KB/12MB, paused 1.410ms total 137.466ms
+12-02 07:02:05.441  2468  3209 I SP      : Sync for bundled_emoji succeeded in 449 ms: {added: [442dd7424a2b73ebe817b5223ec48db9], metadata: false
+12-02 07:02:05.468  2050  3289 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-02 07:02:05.468  2050  3289 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-02 07:02:05.468  2050  3289 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-02 07:02:05.529  2468  3209 I SP      : <==== Finishing job {m:b, bg}, 201 ms. elapsed since start
+12-02 07:02:05.530  2468  3209 I SP      : Download stopped: emoji:442dd7424a2b73ebe817b5223ec48db9, succeeded, size: 94091
+12-02 07:02:05.586  2050  3204 E NetworkScheduler.ATC: Called cancelTask for already completed task com.google.android.inputmethod.latin/com.firebase.jobdispatcher.GooglePlayReceiver{u=0 tag="superpacks-main" trigger=window{start=0s,end=1s,earliest=0s,latest=0s} requirements=[NET_CONNECTED] attributes=[PERSISTED] scheduled=0s last_run=0s jid=N/A status=ACTIVE retries=0 client_lib=FIREBASE_JOB_DISPATCHER-1} :1 [CONTEXT service_id=218 ]
+12-02 07:02:05.603  2468  3101 I EmojiSuperpacksManager: processPackSet() : isBundled = true
+12-02 07:02:05.603  2468  6702 I EmojiSuperpacksManager: triggerSync() : isBundled = false
+12-02 07:02:05.604  2468  6702 I EmojiShortcutsLoader: Reading en_US emoji shortcuts
+12-02 07:02:05.711  2468  6702 I EmojiShortcutsLoader: Read en_US emoji shortcuts successfully.
+12-02 07:02:05.711  2468  6702 I EmojiShortcutsLoader: 1 emoji shortcut maps loaded.
+12-02 07:02:05.712  2468  6702 I EmojiShortcutsLoader: Finished loading emoji shortcuts
+12-02 07:02:05.722  2468  3209 I SP      : Registering emoji.3, url: https://www.gstatic.com/android/keyboard/modelpack/emoji/20180213165651/superpacks_manifest.zip, constraints: m:*, flags: fg, requested: 3, current: 3
+12-02 07:02:05.739  2468  2468 I PhenotypeUpdate: onReceive() urgent = false
+12-02 07:02:05.743  4448  6480 I Bugle   : BuglePhenotypeBroadcastReceiver.onReceive
+12-02 07:02:05.750  2050  3289 I aopq    : Scheduling Phenotype for a PhenotypeSyncImmediately(13, com.google.android.gms) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-02 07:02:05.762  2468  3209 I SP      : Sync for emoji succeeded in 598 ms: {added: [442dd7424a2b73ebe817b5223ec48db9], metadata: false
+12-02 07:02:05.767  2468  3209 I EmojiSlicingStrategy: matchEnabledLocalesWithPackLocales() : User enabled 1 locales; returning 1 slices
+12-02 07:02:05.767  2468  3209 I SP      : Syncing emoji (3) with slices: [{442dd7424a2b73ebe817b5223ec48db9, m:*}], metadata: false
+12-02 07:02:05.781  2468  2545 I EmojiSuperpacksManager: processPackSet() : isBundled = false
+12-02 07:02:05.781  2468  6702 I EmojiShortcutsLoader: Reading en_US emoji shortcuts
+12-02 07:02:05.786  2468  6702 I EmojiShortcutsLoader: Read en_US emoji shortcuts successfully.
+12-02 07:02:05.786  2468  6702 I EmojiShortcutsLoader: 1 emoji shortcut maps loaded.
+12-02 07:02:05.793  2468  3209 I SP      : Sync for emoji succeeded in 27 ms: no changes
+12-02 07:02:05.805  2468  6702 I EmojiShortcutsLoader: Finished loading emoji shortcuts
+12-02 07:02:05.847  2050  2061 I .gms.persisten: Background young concurrent copying GC freed 97800(5026KB) AllocSpace objects, 10(428KB) LOS objects, 35% free, 9204KB/13MB, paused 6.457ms total 43.911ms
+12-02 07:02:05.851  4448  4448 I BugleRcs: RcsAvailability: updating
+12-02 07:02:05.851  4448  6728 I BugleRcs: RcsAvailability: No minimum Cs.apk version is set, not checking Cs.apk version
+12-02 07:02:05.853  4448  6729 I BugleRcs: MCCMNC is NOT RCS enabled
+12-02 07:02:05.853  4448  6729 I BugleRcs: Prod Fi device disabled - Not a Fi device
+12-02 07:02:05.853  4448  6728 I BugleRcs: RcsAvailability: config server url unavailable - Carrier is not RCS enabled
+12-02 07:02:05.875  4839  6698 W rtkid.app.debu: Accessing hidden method Lsun/misc/Unsafe;->getObject(Ljava/lang/Object;J)Ljava/lang/Object; (greylist, linking, allowed)
+12-02 07:02:05.875  4839  6698 W rtkid.app.debu: Accessing hidden method Lsun/misc/Unsafe;->putObject(Ljava/lang/Object;JLjava/lang/Object;)V (greylist, linking, allowed)
+12-02 07:02:05.875  4839  6698 W rtkid.app.debu: Accessing hidden method Lsun/misc/Unsafe;->putInt(Ljava/lang/Object;JI)V (greylist, linking, allowed)
+12-02 07:02:05.875  4839  6698 W rtkid.app.debu: Accessing hidden method Lsun/misc/Unsafe;->getInt(Ljava/lang/Object;J)I (greylist, linking, allowed)
+12-02 07:02:05.875  4839  6698 W rtkid.app.debu: Accessing hidden method Lsun/misc/Unsafe;->putObject(Ljava/lang/Object;JLjava/lang/Object;)V (greylist, linking, allowed)
+12-02 07:02:05.876  4839  6698 W rtkid.app.debu: Accessing hidden method Lsun/misc/Unsafe;->putObject(Ljava/lang/Object;JLjava/lang/Object;)V (greylist, linking, allowed)
+12-02 07:02:05.877  4839  6698 W rtkid.app.debu: Accessing hidden method Lsun/misc/Unsafe;->putInt(Ljava/lang/Object;JI)V (greylist, linking, allowed)
+12-02 07:02:05.877  4839  6698 W rtkid.app.debu: Accessing hidden method Lsun/misc/Unsafe;->putInt(Ljava/lang/Object;JI)V (greylist, linking, allowed)
+12-02 07:02:06.043  1906  1931 E memtrack: Couldn't load memtrack module
+12-02 07:02:06.043  1906  1931 W android.os.Debug: failed to get memory consumption info: -1
+12-02 07:02:06.467  2468  2468 I NoticeManager: Posting notice [import_user_contacts] to default priority queue
+12-02 07:02:06.471  2468  2468 I KeyboardViewUtil: systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+12-02 07:02:06.471  2468  2468 I AndroidIME: LatinIme.onActivate() : EditorInfo = Package = com.smartkid.app.debug : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable
+12-02 07:02:06.478  2468  2468 I NoticeManager: Posting notice [import_user_contacts] to default priority queue
+12-02 07:02:06.480  2468  2468 I Conv2QueryExtension: Current locale: en_US, config allows these locales: de,en,fr,it,es,pt
+12-02 07:02:06.480  2468  2468 I Conv2QueryExtension: Conv2Query not enabled due to current app [com.smartkid.app.debug] not in whitelist
+12-02 07:02:06.480  2468  2468 I Conv2QueryExtension: onActivate() : Disabled by unsupported host app
+12-02 07:02:06.488  2468  6706 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-02 07:02:06.488  2468  6706 W libc    : Unable to set property "qemu.gles" to "1": connection failed; errno=13 (Permission denied)
+12-02 07:02:06.502  2468  6706 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-02 07:02:06.503  2468  6706 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-02 07:02:06.504  2468  6706 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-02 07:02:06.510  2468  6706 D HostConnection: HostConnection::get() New Host Connection established 0x7c5fc1311d20, tid 6706
+12-02 07:02:06.520  2468  6706 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-02 07:02:06.524  2070  2299 D EGL_emulation: eglMakeCurrent: 0x7c5fc2da85a0: ver 3 0 (tinfo 0x7c600ec9e9e0)
+12-02 07:02:06.527  2468  6706 D EGL_emulation: eglCreateContext: 0x7c5fb7308880: maj 3 min 0 rcv 3
+12-02 07:02:06.544  2468  6706 D EGL_emulation: eglMakeCurrent: 0x7c5fb7308880: ver 3 0 (tinfo 0x7c5fb72ec440)
+12-02 07:02:06.593  1695  1810 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10096640
+12-02 07:02:06.596  1567  1567 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-02 07:02:06.596  2468  6706 W Gralloc3: mapper 3.x is not supported
+12-02 07:02:06.597  2468  6706 D HostConnection: createUnique: call
+12-02 07:02:06.597  2468  6706 D HostConnection: HostConnection::get() New Host Connection established 0x7c5fb73089c0, tid 6706
+12-02 07:02:06.600  2468  6706 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-02 07:02:06.601  2468  6706 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-02 07:02:06.601  2468  6706 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff60b000 size 0x2000
+12-02 07:02:06.603  1695  1810 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10096640
+12-02 07:02:06.604  1695  1810 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10096640
+12-02 07:02:06.609  2468  6706 D EGL_emulation: eglMakeCurrent: 0x7c5fb7308880: ver 3 0 (tinfo 0x7c5fb72ec440)
+12-02 07:02:06.786  2468  2479 I putmethod.lati: NativeAlloc concurrent copying GC freed 135784(4872KB) AllocSpace objects, 10(672KB) LOS objects, 46% free, 6963KB/12MB, paused 1.654ms total 179.245ms
+12-02 07:02:06.471  2468  2468 W RenderThread: type=1400 audit(0.0:53): avc: denied { write } for name="property_service" dev="tmpfs" ino=264 scontext=u:r:untrusted_app_27:s0:c133,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.google.android.inputmethod.latin
+12-02 07:02:07.195  4839  4860 I rtkid.app.debu: Background concurrent copying GC freed 150160(5660KB) AllocSpace objects, 2(68KB) LOS objects, 43% free, 7845KB/13MB, paused 11.494ms total 439.564ms
+12-02 07:02:07.344  2468  6706 I OpenGLRenderer: Davey! duration=865ms; Flags=1, IntendedVsync=144766621412, Vsync=144766621412, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=144774534064, AnimationStart=144774544088, PerformTraversalsStart=144774544501, DrawStart=144894686542, SyncQueued=144897011342, SyncStart=144898789894, IssueDrawCommandsStart=144898942935, SwapBuffers=145566853889, FrameCompleted=145633977355, DequeueBufferDuration=60000, QueueBufferDuration=985000,
+12-02 07:02:07.369  2050  6555 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-02 07:02:07.379  4839  4839 W IInputConnectionWrapper: getTextBeforeCursor on inactive InputConnection
+12-02 07:02:07.388  4839  4839 W IInputConnectionWrapper: getSelectedText on inactive InputConnection
+12-02 07:02:07.405  4839  4839 W IInputConnectionWrapper: getTextAfterCursor on inactive InputConnection
+12-02 07:02:07.406  2468  2468 I Choreographer: Skipped 54 frames!  The application may be doing too much work on its main thread.
+12-02 07:02:07.471  2468  6706 D EGL_emulation: eglMakeCurrent: 0x7c5fb7308880: ver 3 0 (tinfo 0x7c5fb72ec440)
+12-02 07:02:07.507  2050  6720 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-02 07:02:07.534  1695  1810 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10096640
+12-02 07:02:07.558  4839  4839 D LifecycleMonitor: Lifecycle status change: com.smartkid.app.MainActivity@b59947b in: PAUSED
+12-02 07:02:07.558  4839  4839 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.smartkid.app.MainActivity@b59947b
+12-02 07:02:07.559  1906  1927 E system_server: Invalid ID 0x00000000.
+12-02 07:02:07.569  1906  6700 W InputReader: Device has associated, but no associated display id.
+12-02 07:02:07.569  1906  6700 I chatty  : uid=1000(system) Binder:1906_1F identical 18 lines
+12-02 07:02:07.569  1906  6700 W InputReader: Device has associated, but no associated display id.
+12-02 07:02:07.572  1695  1810 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-02 07:02:07.593  2050  4011 I LogUtils: [Places]: ?: PlacesBleScanner stop() [CONTEXT service_id=253 ]
+12-02 07:02:07.594  2050  2050 I BeaconBle: Scan : No clients left, canceling alarm. [CONTEXT service_id=111 ]
+12-02 07:02:07.600  2050  3521 W GCoreFlp: No location to return for getLastLocation()
+12-02 07:02:07.604  2050  4011 I PlacesLogger: [PlaceInferenceEngine]: [anon] Changed inference mode: 0 [CONTEXT service_id=253 ]
+12-02 07:02:07.617  2050  2050 I BeaconBle: Scan canceled successfully. [CONTEXT service_id=111 ]
+12-02 07:02:07.628  1661  1661 D Zygote  : Forked child process 6734
+12-02 07:02:07.637  2468  6706 D EGL_emulation: eglMakeCurrent: 0x7c5fb7308880: ver 3 0 (tinfo 0x7c5fb72ec440)
+12-02 07:02:07.640  6734  6734 I .app.debug.tes: Late-enabling -Xcheck:jni
+12-02 07:02:07.640  2468  2468 I PhenotypeExpConfig: refreshConfiguration() : Force = false : UpdateAvailable = true : Age = 1 minutes : MaxAge = 720 minutes
+12-02 07:02:07.648  4839  4839 W IInputConnectionWrapper: beginBatchEdit on inactive InputConnection
+12-02 07:02:07.648  4839  4839 W IInputConnectionWrapper: getTextBeforeCursor on inactive InputConnection
+12-02 07:02:07.651  2468  2468 I AndroidIME: LatinIme.onDeactivate()
+12-02 07:02:07.652  1695  1810 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-02 07:02:07.664  4839  4839 W IInputConnectionWrapper: endBatchEdit on inactive InputConnection
+12-02 07:02:07.687  6734  6734 E .app.debug.tes: Unknown bits set in runtime_flags: 0x8000
+12-02 07:02:07.687  6734  6734 W .app.debug.tes: Unexpected CPU variant for X86 using defaults: x86_64
+12-02 07:02:07.695  1906  2332 W InputReader: Device has associated, but no associated display id.
+12-02 07:02:07.696  1906  2332 I chatty  : uid=1000(system) Binder:1906_8 identical 28 lines
+12-02 07:02:07.696  1906  2332 W InputReader: Device has associated, but no associated display id.
+12-02 07:02:07.754  1906  1927 W InputReader: Device has associated, but no associated display id.
+12-02 07:02:07.754  1906  1927 I chatty  : uid=1000(system) android.anim identical 18 lines
+12-02 07:02:07.754  1906  1927 W InputReader: Device has associated, but no associated display id.
+12-02 07:02:07.762  1695  1810 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10096640
+12-02 07:02:07.790  2468  6706 I OpenGLRenderer: Davey! duration=1082ms; Flags=1, IntendedVsync=144783289613, Vsync=145683289577, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=145695453431, AnimationStart=145695467052, PerformTraversalsStart=145695467662, DrawStart=145713706983, SyncQueued=145713714493, SyncStart=145928288128, IssueDrawCommandsStart=145931054324, SwapBuffers=146037718431, FrameCompleted=146080117096, DequeueBufferDuration=28535000, QueueBufferDuration=166000,
+12-02 07:02:07.792  6734  6734 I .app.debug.tes: The ClassLoaderContext is a special shared library.
+12-02 07:02:07.795  1718  1999 D PermissionCache: checking android.permission.READ_FRAME_BUFFER for uid=1000 => granted (151 us)
+12-02 07:02:07.795  1695  1810 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 6639616
+12-02 07:02:07.795  6734  6734 I .app.debug.tes: The ClassLoaderContext is a special shared library.
+12-02 07:02:07.796  2468  6706 D EGL_emulation: eglMakeCurrent: 0x7c5fb7308880: ver 3 0 (tinfo 0x7c5fb72ec440)
+12-02 07:02:07.809  4839  6692 D EGL_emulation: eglMakeCurrent: 0x7c600f072560: ver 3 0 (tinfo 0x7c5fbec5aba0)
+12-02 07:02:08.001  1718  1999 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-02 07:02:08.005  1906  1926 W system_server: Long monitor contention with owner android.anim (1927) at void com.android.server.wm.WindowSurfacePlacer.lambda$new$0$WindowSurfacePlacer()(WindowSurfacePlacer.java:61) waiters=0 in void com.android.server.wm.ActivityTaskManagerService.lambda$notifyEnterAnimationComplete$1$ActivityTaskManagerService(android.os.IBinder) for 250ms
+12-02 07:02:08.006  1906  3664 W system_server: Long monitor contention with owner android.anim (1927) at void com.android.server.wm.WindowSurfacePlacer.lambda$new$0$WindowSurfacePlacer()(WindowSurfacePlacer.java:61) waiters=3 in com.android.server.wm.WindowProcessController com.android.server.wm.ActivityTaskManagerService$LocalService.getTopApp() for 235ms
+12-02 07:02:08.007  1718  1784 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-02 07:02:08.040  2070  2299 D EGL_emulation: eglMakeCurrent: 0x7c5fc2da85a0: ver 3 0 (tinfo 0x7c600ec9e9e0)
+12-02 07:02:08.054  6734  6755 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-02 07:02:08.054  6734  6755 W libc    : Unable to set property "qemu.gles" to "1": connection failed; errno=13 (Permission denied)
+12-02 07:02:08.060  6734  6755 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-02 07:02:08.060  6734  6755 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-02 07:02:08.061  6734  6755 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-02 07:02:08.122  1718  1784 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-02 07:02:08.123  1718  2302 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-02 07:02:08.123  1906  6757 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-02 07:02:08.134  4839  4839 D LifecycleMonitor: Lifecycle status change: com.smartkid.app.MainActivity@b59947b in: STOPPED
+12-02 07:02:08.134  4839  4839 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.smartkid.app.MainActivity@b59947b
+12-02 07:02:08.182  1906  1921 W InputReader: Device has associated, but no associated display id.
+12-02 07:02:08.182  1906  1921 I chatty  : uid=1000(system) Binder:1906_1 identical 8 lines
+12-02 07:02:08.182  1906  1921 W InputReader: Device has associated, but no associated display id.
+12-02 07:02:08.221  2050  3204 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-02 07:02:08.221  2050  6720 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-02 07:02:08.232  6734  6754 D HostConnection: HostConnection::get() New Host Connection established 0x7c600ec48000, tid 6754
+12-02 07:02:08.236  6734  6754 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-02 07:02:08.239  2586  2597 I s.nexuslaunche: NativeAlloc concurrent copying GC freed 14269(941KB) AllocSpace objects, 28(1280KB) LOS objects, 49% free, 3195KB/6391KB, paused 14us total 146.161ms
+12-02 07:02:08.250  1906  6757 W libc    : Unable to set property "qemu.gles" to "1": error code: 0x18
+12-02 07:02:08.251  1906  6757 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-02 07:02:08.252  1906  6757 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-02 07:02:08.253  1906  6757 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-02 07:02:08.256  6734  6754 D EGL_emulation: eglCreateContext: 0x7c600ec485a0: maj 3 min 0 rcv 3
+12-02 07:02:08.257  6734  6754 D EGL_emulation: eglMakeCurrent: 0x7c600ec485a0: ver 3 0 (tinfo 0x7c600ec40380)
+12-02 07:02:08.259  1906  6757 D HostConnection: HostConnection::get() New Host Connection established 0x7c5fb297a6c0, tid 6757
+12-02 07:02:08.259  1906  6757 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-02 07:02:08.262  1906  6757 D EGL_emulation: eglCreateContext: 0x7c5fb297b480: maj 3 min 0 rcv 3
+12-02 07:02:08.262  1906  6757 D EGL_emulation: eglMakeCurrent: 0x7c5fb297b480: ver 3 0 (tinfo 0x7c5fbfe5ed00)
+12-02 07:02:08.278  4839  4839 D LifecycleMonitor: Lifecycle status change: com.smartkid.app.MainActivity@b59947b in: DESTROYED
+12-02 07:02:08.278  4839  4839 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-02 07:02:08.283  1695  1810 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+12-02 07:02:08.284  1567  1567 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-02 07:02:08.284  6734  6754 W Gralloc3: mapper 3.x is not supported
+12-02 07:02:08.286  6734  6754 D HostConnection: createUnique: call
+12-02 07:02:08.286  6734  6754 D HostConnection: HostConnection::get() New Host Connection established 0x7c600ec48780, tid 6754
+12-02 07:02:08.286  6734  6754 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-02 07:02:08.287  6734  6754 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-02 07:02:08.287  6734  6754 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff609000 size 0x2000
+12-02 07:02:08.291  2050  2050 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_BY_PENDING_INTENT pendingIntent=PendingIntent[creatorPackage=com.google.android.gms], packageName=com.google.android.gms]
+12-02 07:02:08.298  4839  4899 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@e8c2c67]
+12-02 07:02:08.299  4839  4899 I TestRunner: finished: fullAppWalkthrough(com.smartkid.app.UiSmokeTest)

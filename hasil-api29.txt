@@ -1,0 +1,68 @@
+[07:00:00] === SMARTKID uji emulator API 29 ===
+Android 10
+[07:00:00] --- Instrumented test (UI + notifikasi + tombol aksi) ---
+[07:02:12] ✅ PASS  Instrumented test (UiSmokeTest, NotificationFlowTest)
+[07:02:12] --- Uji sistem (aplikasi ditutup / hemat baterai / restart) ---
+Performing Streamed Install
+Success
+Starting: Intent { cmp=com.smartkid.app.debug/com.smartkid.app.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.smartkid.app.debug/com.smartkid.app.MainActivity
+TotalTime: 1328
+WaitTime: 1352
+Complete
+[07:02:22]    standby bucket: 10
+Added: com.smartkid.app.debug
+[07:02:22]    optimasi baterai: SMARTKID dikecualikan (whitelist)
+[07:02:22] A. Notifikasi saat aplikasi ditutup
+Broadcasting: Intent { act=com.smartkid.app.debug.SEED flg=0x400020 cmp=com.smartkid.app.debug/com.smartkid.app.DebugHookReceiver (has extras) }
+Broadcast completed: result=0
+[07:02:28]    proses aplikasi sudah tidak berjalan
+[07:02:28]    [kondisi] bucket=10 low_power=0 deep=ACTIVE
+[07:04:04]    notifikasi 'UJI_TUTUP' muncul setelah 95s menunggu
+[07:04:04] ✅ PASS  Notifikasi muncul saat aplikasi ditutup
+[07:04:04] B. Notifikasi setelah HP restart (aplikasi tidak dibuka)
+Broadcasting: Intent { act=com.smartkid.app.debug.SEED flg=0x400020 cmp=com.smartkid.app.debug/com.smartkid.app.DebugHookReceiver (has extras) }
+Broadcast completed: result=0
+[07:04:29]    boot selesai dalam 21s
+[07:04:51]    [kondisi] bucket=5 low_power=0 deep=ACTIVE
+[07:10:02]    notifikasi 'UJI_REBOOT' muncul setelah 310s menunggu
+[07:10:02] ✅ PASS  Notifikasi muncul setelah restart
+[07:10:02] C. Notifikasi saat mode hemat baterai + Doze (SMARTKID tidak dibatasi baterai)
+Broadcasting: Intent { act=com.smartkid.app.debug.SEED flg=0x400020 cmp=com.smartkid.app.debug/com.smartkid.app.DebugHookReceiver (has extras) }
+Broadcast completed: result=0
+[07:10:08]    proses aplikasi sudah tidak berjalan
+Now forced in to deep idle mode
+[07:10:09]    [kondisi] bucket=5 low_power=1 deep=IDLE
+[07:12:04]    notifikasi 'UJI_HEMAT' muncul setelah 115s menunggu
+[07:12:04] ✅ PASS  Notifikasi muncul saat hemat baterai + Doze
+Light state: OVERRIDE, deep state: IDLE
+[07:12:05] D. [INFO] Hemat baterai + Doze TANPA pengecualian optimasi baterai
+Removed: com.smartkid.app.debug
+Broadcasting: Intent { act=com.smartkid.app.debug.SEED flg=0x400020 cmp=com.smartkid.app.debug/com.smartkid.app.DebugHookReceiver (has extras) }
+Broadcast completed: result=0
+[07:12:12]    proses aplikasi sudah tidak berjalan
+Now forced in to deep idle mode
+[07:14:03]    notifikasi 'UJI_TANPAWL' muncul setelah 110s menunggu
+[07:14:03] ℹ️  INFO  tanpa pengecualian baterai: notifikasi TETAP muncul
+Light state: OVERRIDE, deep state: IDLE
+Added: com.smartkid.app.debug
+--------- beginning of main
+--------- beginning of system
+12-02 07:04:36.865  4442  4442 I SmartKidReceiver: SystemEvent: android.intent.action.BOOT_COMPLETED
+12-02 07:04:37.010  4442  4522 I SmartKidAlarm: rescheduleAll: 31 jadwal
+12-02 07:04:37.023  4442  4518 I SmartKidAlarm: rescheduleAll: 31 jadwal
+12-02 07:10:00.132  5192  5192 I SmartKidReceiver: Alarm diterima: type=main id=31 day=20789 index=0
+12-02 07:10:00.153  5192  5212 I SmartKidReceiver: Proses alarm 'UJI_REBOOT': closed=false ended=false
+12-02 07:10:00.195  5192  5212 I SmartKidAlarm: rescheduleAll: 31 jadwal
+12-02 07:10:02.464  5192  5212 I SMARTKID_TEST: SEED id=32 title=UJI_HEMAT start=2026-12-02T07:12
+12-02 07:12:00.057  5432  5432 I SmartKidReceiver: Alarm diterima: type=main id=32 day=20789 index=0
+12-02 07:12:00.080  5432  5458 I SmartKidReceiver: Proses alarm 'UJI_HEMAT': closed=false ended=false
+12-02 07:12:00.124  5432  5452 I SmartKidAlarm: rescheduleAll: 32 jadwal
+12-02 07:12:05.868  5432  5452 I SMARTKID_TEST: SEED id=33 title=UJI_TANPAWL start=2026-12-02T07:14
+12-02 07:14:00.057  5739  5739 I SmartKidReceiver: Alarm diterima: type=main id=33 day=20789 index=0
+12-02 07:14:00.091  5739  5763 I SmartKidReceiver: Proses alarm 'UJI_TANPAWL': closed=false ended=false
+12-02 07:14:00.131  5739  5765 I SmartKidAlarm: rescheduleAll: 33 jadwal
+[07:14:03] --- Crash log ---
+[07:14:04] === Selesai: 0 kegagalan ===
